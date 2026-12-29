@@ -37,7 +37,7 @@ SHADE_PAGES = {
     'Montoc|Bronzer luminoso en polvo + brocha Hello beach': 'https://montoccosmetictools.com/products/bronzer-luminoso-en-polvo-polvo-bronceador-para-todos-los-tonos-de-piel',
     'Montoc|Paleta Harmony x6': 'https://montoccosmetictools.com/products/paleta-de-sombras-harmony-eyeshadow-palette',
     'Montoc|Lápiz delineador de labios': 'https://montoccosmetictools.com/products/lapiz-de-labios-montoc',
-    'Montoc|Hidratante de Labios Lippie Balm': 'https://montoccosmetictools.com/products/hidratante-de-labios-lippie-balm-natural',
+    'Montoc|Hidratante de labios Lippie Balm': 'https://montoccosmetictools.com/products/hidratante-de-labios-lippie-balm-natural',
     'Montoc|Kit de brochas de maquillaje Fluffy x 10': 'https://montoccosmetictools.com/products/kit-profesional-de-brochas-flofi-x-10-piezas',
     'Montoc|Brocha mini viajera': 'https://montoccosmetictools.com/products/brochas-minimi',
     # Bloomshell: bloomshell.co es la tienda oficial; las otras son tiendas que revenden la marca.
@@ -99,7 +99,7 @@ SHADE_PAGES = {
         'vtex': 'https://www.samycosmetics.com', 'ft': 'polvo suelto',
         'title': r'^polvo suelto (?P<tono>.+?)\s+samy\s+8\s*g', 'source': 'https://www.samycosmetics.com/polvo%20suelto'},
     'Samy|Rubor en barra Velvet Glam': 'https://www.samycosmetics.com/rubor-en-barra-velvet-glam-s421/p',
-    'Samy|Rubor Compacto Velvet Glam Samy': 'https://www.samycosmetics.com/rubor-compacto-velvet-glam-s422/p',
+    'Samy|Rubor compacto Velvet Glam Samy': 'https://www.samycosmetics.com/rubor-compacto-velvet-glam-s422/p',
     'Samy|Rubor 2 en 1 Sunset Glam Samy': 'https://www.samycosmetics.com/rubor-2-en-1-sunset-glam-samy-s388-1/p',
     'Samy|Tinta en crema Lip Blush': 'https://www.samycosmetics.com/tinta-en-crema-samy-s383/p',
     'Samy|Contorno en barra Velvet Glam': 'https://www.samycosmetics.com/contorno-en-barra-velvet-glam-s420/p',
@@ -153,7 +153,7 @@ SHADE_PAGES = {
     'Fantiluna|Mantequilla corporal x 220 ml': {
         'woo': 'https://fantiluna.com', 'category': 340, 'title': r'^mantequilla corporal (?P<tono>.+?)(?: 220 ?ml)?$',
         'source': 'https://fantiluna.com/categoria-producto/mantequillas-corporales/'},
-    'Fantiluna|Exfoliante corporal x 220ml': {
+    'Fantiluna|Exfoliante corporal x 220 ml': {
         'woo': 'https://fantiluna.com', 'category': 322, 'title': r'^exfoliante corporal (?:de )?(?P<tono>.+)$',
         'source': 'https://fantiluna.com/categoria-producto/exfoliantes/'},
     'Fantiluna|Splash corporal x 250 ml': {
@@ -210,7 +210,7 @@ SHADE_NAME_FIXES = {
     'Raquel|Polvo suelto traslúcido mate minerals con avena y trigo': {'1 traslucidos': '1 Traslúcidos'},
     'OG|Rubor matte Daily': {'02 coray': '02 Coral'},
     'Milagros|Perfume capilar y corporal': {'bali': 'Balí'},   # como lo escribe el catálogo
-    'Fantiluna|Exfoliante corporal x 220ml': {'exploción tropical': 'Explosión Tropical'},
+    'Fantiluna|Exfoliante corporal x 220 ml': {'exploción tropical': 'Explosión Tropical'},
     'Fantiluna|Crema corporal': {'seduccion': 'Seducción'},
 }
 

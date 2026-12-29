@@ -58,7 +58,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
 | `montoc-003-1.png` | Base Glow Filter | — | 3 | Media |
-| `montoc-003-2.png` | Polvos Translúcidos | 5gr · 10gr · 30gr | 3 | Alta |
+| `montoc-003-2.png` | Polvos Translúcidos | 5 gr · 10 gr · 30 gr | 3 | Alta |
 | `montoc-004-1.png` | Paleta Light Set | — | 4 | Alta |
 | `montoc-004-2.png` | Rubor líquido radiante Glow Filter | — | 4 | Media |
 | `montoc-005-1.png` | Bronzer Drops Light | — | 5 | Alta |
@@ -66,8 +66,8 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `montoc-006-1.png` | Paleta Harmony x6 | — | 6 | Media |
 | `montoc-006-2.png` | Brow Wax Ultra Fijador de cejas | — | 6 | Media |
 | `montoc-007-1.png` | Lápiz delineador de labios | — | 7 | Alta |
-| `montoc-007-2.png` | Hidratante de Labios Lippie Balm | — | 7 | Media |
-| `montoc-008-1.png` | Fijador de maquillaje Dixy Fix | 10ml · 30ml · 80ml · 200ml | 8 | Alta |
+| `montoc-007-2.png` | Hidratante de labios Lippie Balm | — | 7 | Media |
+| `montoc-008-1.png` | Fijador de maquillaje Dixy Fix | 10 ml · 30 ml · 80 ml · 200 ml | 8 | Alta |
 | `montoc-009-1.png` | Set de Borlas | — | 9 | Alta |
 | `montoc-009-2.png` | Kit de brochas de maquillaje Fluffy x 10 | — | 9 | Baja |
 | `montoc-010-1.png` | Esponja mini para difuminar maquillaje | — | 10 | Media |
@@ -95,7 +95,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `bloomshell-019-1.png` | Bloom Termo | — | 19 | Media |
 | `bloomshell-019-2.png` | Bloom porta cosméticos | — | 19 | Media |
 | `bloomshell-020-1.png` | Kit Kiss Love | — | 20 | Media |
-| `bloomshell-021-1.png` | Beauty Blender Xl | — | 21 | Media |
+| `bloomshell-021-1.png` | Beauty Blender XL | — | 21 | Media |
 | `bloomshell-021-2.png` | Bloom Blender Bliss | — | 21 | Media |
 
 ### Girly (3)
@@ -140,10 +140,10 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
-| `atenea-030-1.png` | Base de maquillaje 1ST Scene | 30ml · 50 ml | 30 | Media |
+| `atenea-030-1.png` | Base de maquillaje 1ST Scene | 30 ml · 50 ml | 30 | Media |
 | `atenea-030-2.png` | Serum Tinted 1ST Scene | — | 30 | Media |
 | `atenea-031-1.png` | Polvo en gel matificante Matterpowder | — | 31 | Alta |
-| `atenea-031-2.png` | Polvo suelto- Banana 1ST Scene | 9 gr · 30 gr | 31 | Media |
+| `atenea-031-2.png` | Polvo suelto - Banana 1ST Scene | 9 gr · 30 gr | 31 | Media |
 | `atenea-032-1.png` | Rubor compacto 1ST Scene | — | 32 | Media |
 | `atenea-032-2.png` | Rubor cremoso en barra | — | 32 | Media |
 | `atenea-033-1.png` | Bronzer cremoso en barra | — | 33 | Alta |
@@ -158,8 +158,8 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `atenea-038-1.png` | Delineador de cejas | — | 38 | Media |
 | `atenea-039-1.png` | Lápiz delineador Color pencil | — | 39 | Alta |
 | `atenea-039-2.png` | Lip Balm Mask | — | 39 | Alta |
-| `atenea-040-1.png` | Primer Gummy | 15 ml · 30ml | 40 | Alta |
-| `atenea-041-1.png` | Brocha duo Base y productos en crema | — | 41 | Alta |
+| `atenea-040-1.png` | Primer Gummy | 15 ml · 30 ml | 40 | Alta |
+| `atenea-041-1.png` | Brocha dúo Base y productos en crema | — | 41 | Alta |
 | `atenea-041-2.png` | Beauty sponge | — | 41 | Alta |
 | `atenea-042-1.png` | Encrespador Focus | — | 42 | Media |
 | `atenea-042-2.png` | Mini beauty sponge trio | — | 42 | Media |
@@ -176,9 +176,9 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `prosa-045-2.png` | Pestañina Sensual Love | — | 45 | Media |
 | `prosa-046-1.png` | Pestañina con aceite de mamey | — | 46 | Media |
 | `prosa-046-2.png` | Pestañina con aceite de aguacate | — | 46 | Media |
-| `prosa-047-1.png` | Pestañina red passion | — | 47 | Media |
+| `prosa-047-1.png` | Pestañina Red Passion | — | 47 | Media |
 | `prosa-047-2.png` | Aceite para pestañas | — | 47 | Media |
-| `prosa-048-1.png` | Pestañina maxivolumen Borgoña | — | 48 | Media |
+| `prosa-048-1.png` | Pestañina Maxivolumen Borgoña | — | 48 | Media |
 | `prosa-048-2.png` | Tratamiento en máscara para pestañas y cejas | — | 48 | Baja |
 
 ### Samy (12)
@@ -187,7 +187,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | --- | --- | --- | ---: | --- |
 | `samy-049-1.png` | Polvo suelto | Pequeño · Normal | 49 | Media |
 | `samy-049-2.png` | Rubor en barra Velvet Glam | — | 49 | Media |
-| `samy-050-1.png` | Rubor Compacto Velvet Glam Samy | — | 50 | Media |
+| `samy-050-1.png` | Rubor compacto Velvet Glam Samy | — | 50 | Media |
 | `samy-050-2.png` | Rubor 2 en 1 Sunset Glam Samy | — | 50 | Media |
 | `samy-051-1.png` | Tinta en crema Lip Blush | — | 51 | Media |
 | `samy-051-2.png` | Contorno en barra Velvet Glam | — | 51 | Media |
@@ -206,14 +206,14 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `lula-056-1.png` | Aceite para labios con charm | — | 56 | Media |
 | `lula-056-2.png` | Bálsamo de labios | — | 56 | Alta |
 | `lula-057-1.png` | Bálsamo desmaquillante | — | 57 | Alta |
-| `lula-057-2.png` | Contorno de ojos Aloe Vera | — | 57 | Alta |
+| `lula-057-2.png` | Contorno de ojos aloe vera | — | 57 | Alta |
 | `lula-058-1.png` | Toallas húmedas desmaquillantes | — | 58 | Media |
-| `lula-058-2.png` | Parches de puntos negros x 8 Unidades | — | 58 | Alta |
+| `lula-058-2.png` | Parches de puntos negros x 8 unidades | — | 58 | Alta |
 | `lula-059-1.png` | Hidratante facial de noche con ceramidas | — | 59 | Alta |
 | `lula-059-2.png` | Hidratante facial de día con ceramidas | — | 59 | Alta |
-| `lula-060-1.png` | Tónico de Rosas | — | 60 | Alta |
-| `lula-061-1.png` | Kit de brochas Marshmallow X 13pcs | — | 61 | Media |
-| `lula-061-2.png` | Kit de brochas Uva X 14pcs | — | 61 | Media |
+| `lula-060-1.png` | Tónico de rosas | — | 60 | Alta |
+| `lula-061-1.png` | Kit de brochas Marshmallow x 13 pcs | — | 61 | Media |
+| `lula-061-2.png` | Kit de brochas Uva x 14 pcs | — | 61 | Media |
 
 ### Raquel (1)
 
@@ -270,12 +270,12 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `bioaqua-074-2.png` | Tónico de centella asiática | — | 74 | Media |
 | `bioaqua-075-1.png` | Tónico de arroz | — | 75 | Media |
 | `bioaqua-075-2.png` | Tónico de ácido hialurónico | — | 75 | Media |
-| `bioaqua-076-1.png` | Serum de vitamina C | — | 76 | Media |
-| `bioaqua-076-2.png` | Serum de centella asiática | — | 76 | Media |
+| `bioaqua-076-1.png` | Sérum de vitamina C | — | 76 | Media |
+| `bioaqua-076-2.png` | Sérum de centella asiática | — | 76 | Media |
 | `bioaqua-077-1.png` | Esencia de arroz | — | 77 | Media |
-| `bioaqua-077-2.png` | Serum de ácido hialurónico | — | 77 | Media |
-| `bioaqua-078-1.png` | Serum de retinol | — | 78 | Media |
-| `bioaqua-078-2.png` | Serum pure skin | — | 78 | Media |
+| `bioaqua-077-2.png` | Sérum de ácido hialurónico | — | 77 | Media |
+| `bioaqua-078-1.png` | Sérum de retinol | — | 78 | Media |
+| `bioaqua-078-2.png` | Sérum pure skin | — | 78 | Media |
 | `bioaqua-079-1.png` | Crema hidratante con vitamina C | — | 79 | Media |
 | `bioaqua-079-2.png` | Crema hidratante con centella asiática | — | 79 | Media |
 | `bioaqua-080-1.png` | Crema hidratante de arroz | — | 80 | Media |
@@ -287,7 +287,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | --- | --- | --- | ---: | --- |
 | `garnier-081-1.png` | Agua micelar todo en 1 Rosada x 400 ml | 400 ml | 81 | Media |
 | `garnier-081-2.png` | Agua micelar todo en 1 Rosada x 100 ml | 100 ml | 81 | Media |
-| `garnier-082-1.png` | Agua micelar pure active x 400 ml | 400 ml | 82 | Media |
+| `garnier-082-1.png` | Agua micelar Pure Active x 400 ml | 400 ml | 82 | Media |
 | `garnier-082-2.png` | Agua micelar con vitamina C x 400 ml | 400 ml | 82 | Media |
 
 ### Milagros (19)
@@ -295,21 +295,21 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
 | `milagros-083-1.png` | Shampoo herbal x 500 ml (con romero y jengibre) | 500 ml | 83 | Media |
-| `milagros-083-2.png` | Shampoo con cebolla x450 ml (con péptidos) | 450 ml | 83 | Alta |
+| `milagros-083-2.png` | Shampoo con cebolla x 450 ml (con péptidos) | 450 ml | 83 | Alta |
 | `milagros-084-1.png` | Shampoo magia x 450 ml (ácido hialurónico) | 450 ml | 84 | Alta |
 | `milagros-084-2.png` | Shampoo anticaspa x 450 ml | 450 ml | 84 | Alta |
 | `milagros-085-1.png` | Acondicionador ultra nutritivo x 450 ml | 450 ml | 85 | Alta |
 | `milagros-085-2.png` | Acondicionador milagro herbal x 450 ml | 450 ml | 85 | Alta |
-| `milagros-086-1.png` | Acondicionador ultra nutritivo x100 ml | 100 ml | 86 | Media |
-| `milagros-086-2.png` | Acondicionador milagro herbal x100 ml | 100 ml | 86 | Media |
-| `milagros-087-1.png` | Tratamiento Emergencia Capilar x450 ml | 450 ml | 87 | Alta |
+| `milagros-086-1.png` | Acondicionador ultra nutritivo x 100 ml | 100 ml | 86 | Media |
+| `milagros-086-2.png` | Acondicionador milagro herbal x 100 ml | 100 ml | 86 | Media |
+| `milagros-087-1.png` | Tratamiento emergencia capilar x 450 ml | 450 ml | 87 | Alta |
 | `milagros-087-2.png` | Tratamiento nutrición y crecimiento x 450 ml | 450 ml | 87 | Alta |
-| `milagros-088-1.png` | Tratamiento capilar a base de frutas x450 ml | 450 ml | 88 | Alta |
-| `milagros-088-2.png` | Doypack tratamiento capilar a base de frutas x100 ml | 100 ml | 88 | Media |
-| `milagros-089-1.png` | Doypack bio - repolarizador capilar x100 gr | 100 gr | 89 | Media |
-| `milagros-089-2.png` | Doypack tratamiento emergencia capilar x100 gr | 100 gr | 89 | Media |
-| `milagros-090-1.png` | Tratamiento bio - repolarizador capilar x100 ml | 100 ml | 90 | Alta |
-| `milagros-090-2.png` | Tratamiento a base de frutas x100 ml | 100 ml | 90 | Media |
+| `milagros-088-1.png` | Tratamiento capilar a base de frutas x 450 ml | 450 ml | 88 | Alta |
+| `milagros-088-2.png` | Doypack tratamiento capilar a base de frutas x 100 ml | 100 ml | 88 | Media |
+| `milagros-089-1.png` | Doypack bio-repolarizador capilar x 100 gr | 100 gr | 89 | Media |
+| `milagros-089-2.png` | Doypack tratamiento emergencia capilar x 100 gr | 100 gr | 89 | Media |
+| `milagros-090-1.png` | Tratamiento bio-repolarizador capilar x 100 ml | 100 ml | 90 | Alta |
+| `milagros-090-2.png` | Tratamiento a base de frutas x 100 ml | 100 ml | 90 | Media |
 | `milagros-091-1.png` | Gotas Mágicas Capilares | — | 91 | Alta |
 | `milagros-091-2.png` | Tónico revitalizante capilar milagro herbal (tónico con romero) | — | 91 | Media |
 | `milagros-092-1.png` | Perfume capilar y corporal | — | 92 | Alta |
@@ -337,10 +337,10 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
-| `lehit-100-1.png` | Tratamiento aceite de aguacate x30 gr | 30 gr | 100 | Media |
-| `lehit-100-2.png` | Tratamiento complejo biológico con queratina x30gr | 30 gr | 100 | Media |
-| `lehit-101-1.png` | Tratamiento cebolla y jengibre x30 gr | 30 gr | 101 | Media |
-| `lehit-101-2.png` | Tratamiento capullo de gusano de seda x30gr | 30 gr | 101 | Media |
+| `lehit-100-1.png` | Tratamiento aceite de aguacate x 30 gr | 30 gr | 100 | Media |
+| `lehit-100-2.png` | Tratamiento complejo biológico con queratina x 30 gr | 30 gr | 100 | Media |
+| `lehit-101-1.png` | Tratamiento cebolla y jengibre x 30 gr | 30 gr | 101 | Media |
+| `lehit-101-2.png` | Tratamiento capullo de gusano de seda x 30 gr | 30 gr | 101 | Media |
 
 ### Leche pal pelo (22)
 
@@ -356,11 +356,11 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `leche-pal-pelo-105-2.png` | Acondicionador Co-wash rizos y afro x 440 ml | 440 ml | 105 | Media |
 | `leche-pal-pelo-106-1.png` | Mascarilla nutritiva rizos y ondas x 440 ml | 440 ml | 106 | Media |
 | `leche-pal-pelo-106-2.png` | Mascarilla hidrosellante x 440 ml | 440 ml | 106 | Alta |
-| `leche-pal-pelo-107-1.png` | Mascarilla Regenerador Intenso 7 Oleos x 800 ml | 800 ml | 107 | Media |
+| `leche-pal-pelo-107-1.png` | Mascarilla Regenerador Intenso 7 Óleos x 800 ml | 800 ml | 107 | Media |
 | `leche-pal-pelo-107-2.png` | Mascarilla WOW x 800 ml | 800 ml | 107 | Media |
-| `leche-pal-pelo-108-1.png` | Mascarilla Regenerador Intenso 7 Oleos x 40 ml | 40 ml | 108 | Media |
+| `leche-pal-pelo-108-1.png` | Mascarilla Regenerador Intenso 7 Óleos x 40 ml | 40 ml | 108 | Media |
 | `leche-pal-pelo-108-2.png` | Mascarilla WOW x 40 ml | 40 ml | 108 | Media |
-| `leche-pal-pelo-109-1.png` | Termoprotector líquido X 250 ml | 250 ml | 109 | Media |
+| `leche-pal-pelo-109-1.png` | Termoprotector líquido x 250 ml | 250 ml | 109 | Media |
 | `leche-pal-pelo-109-2.png` | Termoprotector tradicional x 440 ml | 440 ml | 109 | Media |
 | `leche-pal-pelo-110-1.png` | Termoprotector protección plus x 440 ml | 440 ml | 110 | Media |
 | `leche-pal-pelo-110-2.png` | Termoprotector rizos y ondas x 440 ml | 440 ml | 110 | Media |
@@ -381,7 +381,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `ole-115-2.png` | Acondicionador hidratación y crecimiento x 500 ml | 500 ml | 115 | Alta |
 | `ole-116-1.png` | Acondicionador hidratación y suavidad x 500 ml | 500 ml | 116 | Alta |
 | `ole-116-2.png` | Acondicionador protección long lasting x 500 ml | 500 ml | 116 | Alta |
-| `ole-117-1.png` | Acondicionador purificante anti-grasa x 500 ml | 500 ml | 117 | Alta |
+| `ole-117-1.png` | Acondicionador purificante antigrasa x 500 ml | 500 ml | 117 | Alta |
 | `ole-117-2.png` | Termoprotector desenredante | — | 117 | Alta |
 | `ole-118-1.png` | Óleo capilar de uchuva Hidratante de puntas | — | 118 | Alta |
 | `ole-118-2.png` | Spray antihumedad - antifrizz | — | 118 | Alta |
@@ -390,8 +390,8 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
-| `nude-119-1.png` | Protector solar Spf30 40 ml | — | 119 | Media |
-| `nude-119-2.png` | Autobronceador Doypack 200ml | — | 119 | Alta |
+| `nude-119-1.png` | Protector solar SPF 30 40 ml | — | 119 | Media |
+| `nude-119-2.png` | Autobronceador Doypack 200 ml | — | 119 | Alta |
 
 ### Johnson's (8)
 
@@ -411,13 +411,13 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
 | `nivea-124-1.png` | Crema hidratante | 30 gr · 60 gr · 150 gr | 124 | Media |
-| `nivea-124-2.png` | Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 Ml | 1000 ml | 124 | Alta |
-| `nivea-125-1.png` | Crema Nivea Corporal Reafirmante Q10 Creatina x 400 ml | 400 ml | 125 | Media |
+| `nivea-124-2.png` | Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 ml | 1000 ml | 124 | Alta |
+| `nivea-125-1.png` | Crema corporal Nivea reafirmante Q10 Creatina x 400 ml | 400 ml | 125 | Media |
 | `nivea-125-2.png` | Crema corporal Nivea milk nutritiva - Piel Seca x 400 ml | 400 ml | 125 | Media |
-| `nivea-126-1.png` | Desodorante aclarado natural Classic Touch x 50ml | 50 ml | 126 | Media |
+| `nivea-126-1.png` | Desodorante aclarado natural Classic Touch x 50 ml | 50 ml | 126 | Media |
 | `nivea-126-2.png` | Desodorante tono natural mujer satín spray x 150 ml | 150 ml | 126 | Media |
-| `nivea-127-1.png` | Desodorante men Invisible Black & White x 50ml | 50 ml | 127 | Media |
-| `nivea-127-2.png` | Desodorante dama Invisible Black & White x 50ml | 50 ml | 127 | Media |
+| `nivea-127-1.png` | Desodorante men Invisible Black & White x 50 ml | 50 ml | 127 | Media |
+| `nivea-127-2.png` | Desodorante dama Invisible Black & White x 50 ml | 50 ml | 127 | Media |
 | `nivea-128-1.png` | Lip care - 24 horas de humectación | — | 128 | Media |
 
 ### Chap Stick (1)
@@ -431,7 +431,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
 | `fantiluna-130-1.png` | Mantequilla corporal x 220 ml | 220 ml | 130 | Media |
-| `fantiluna-130-2.png` | Exfoliante corporal x 220ml | 220 ml | 130 | Media |
+| `fantiluna-130-2.png` | Exfoliante corporal x 220 ml | 220 ml | 130 | Media |
 | `fantiluna-131-1.png` | Splash corporal x 250 ml | 250 ml | 131 | Baja |
 | `fantiluna-131-2.png` | Splash corporal x 105 ml | 105 ml | 131 | Media |
 | `fantiluna-132-1.png` | Iluminador corporal x 160 ml | 160 ml | 132 | Media |

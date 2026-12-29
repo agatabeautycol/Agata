@@ -601,3 +601,12 @@ Ajustes de nombres autorizados: Base Glow Filter sin el sufijo "Glow Filter" (la
 2. **Indicativo del WhatsApp.** El catálogo muestra 3135496268; el enlace usa **+57** (Colombia), deducido del número y de los precios en pesos.
 3. **Referencias.** El proceso de compra dice "Guarda las referencias de los productos", pero el catálogo no tiene códigos. El mensaje de WhatsApp envía el nombre y la marca.
 4. **Ofertas.** No hay en el catálogo 2026; el menú aparece solo cuando un producto tiene `offer`.
+
+## Ortografía (aprobada por Ágata Beauty, diciembre 2026)
+
+Correcciones aplicadas solo a la web (el diseño de Canva queda igual), definidas en `STYLE_FIXES` de `scripts/extract-catalog.py` para que se mantengan al regenerar:
+
+- Tildes: Sérum (los 5 de Bioaqua; *Serum Tinted* y *Serum Flyshy Blushy* son nombres comerciales), 7 Óleos, Brocha dúo.
+- Mayúsculas: Hidratante de labios Lippie Balm, Rubor compacto Velvet Glam, Tónico de rosas, Contorno de ojos aloe vera, Tratamiento emergencia capilar, Crema corporal Nivea reafirmante Q10 Creatina, Pestañina Red Passion, Pestañina Maxivolumen Borgoña, Agua micelar Pure Active, Beauty Blender XL, "Necesidad: Arrugas…".
+- Medidas con espacio y en minúscula: "x 450 ml", "x 30 gr", "x 1000 ml", "x 13 pcs", "220 ml", "5 gr", "30 ml"…; "x 8 unidades"; "SPF 30".
+- Prefijos: antiedad, antigrasa, bio-repolarizador. Espacios: "Polvo suelto - Banana", "✨ Para los ojos".

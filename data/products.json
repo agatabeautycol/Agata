@@ -1736,15 +1736,15 @@
       "price": 27000,
       "variants": [
         {
-          "label": "5gr",
+          "label": "5 gr",
           "price": 27000
         },
         {
-          "label": "10gr",
+          "label": "10 gr",
           "price": 33000
         },
         {
-          "label": "30gr",
+          "label": "30 gr",
           "price": 62000
         }
       ],
@@ -2113,7 +2113,7 @@
     },
     {
       "id": "montoc-007-2",
-      "name": "Hidratante de Labios Lippie Balm",
+      "name": "Hidratante de labios Lippie Balm",
       "brand": "Montoc",
       "category": "Labios",
       "section": "Labios",
@@ -2121,14 +2121,14 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/montoc-007-2.webp",
-      "imageAlt": "Hidratante de Labios Lippie Balm de Montoc",
+      "imageAlt": "Hidratante de labios Lippie Balm de Montoc",
       "imageSource": "https://cdn.shopify.com/s/files/1/0726/7729/4370/files/LIPPIE_BALM_FRAMBUESA.jpg",
       "gallery": [
         {
           "src": "assets/images/productos/montoc-007-2-variantes.webp",
           "width": 720,
           "height": 417,
-          "alt": "Hidratante de Labios Lippie Balm: tonos y presentaciones según el catálogo"
+          "alt": "Hidratante de labios Lippie Balm: tonos y presentaciones según el catálogo"
         }
       ],
       "page": 7,
@@ -2226,19 +2226,19 @@
       "price": 10500,
       "variants": [
         {
-          "label": "10ml",
+          "label": "10 ml",
           "price": 10500
         },
         {
-          "label": "30ml",
+          "label": "30 ml",
           "price": 27500
         },
         {
-          "label": "80ml",
+          "label": "80 ml",
           "price": 39000
         },
         {
-          "label": "200ml",
+          "label": "200 ml",
           "price": 75000
         }
       ],
@@ -3193,7 +3193,7 @@
     },
     {
       "id": "bloomshell-021-1",
-      "name": "Beauty Blender Xl",
+      "name": "Beauty Blender XL",
       "brand": "Bloomshell",
       "category": "Brochas, accesorios y kits",
       "section": "Accesorios",
@@ -3201,7 +3201,7 @@
       "imageWidth": 730,
       "imageHeight": 730,
       "image": "assets/images/productos-hd/bloomshell-021-1.webp",
-      "imageAlt": "Beauty Blender Xl de Bloomshell",
+      "imageAlt": "Beauty Blender XL de Bloomshell",
       "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-13_0b524a3d-30ec-4154-86fc-82fde8cdc4d8.png",
       "page": 21
     },
@@ -4089,7 +4089,7 @@
       "price": 48500,
       "variants": [
         {
-          "label": "30ml",
+          "label": "30 ml",
           "price": 48500
         },
         {
@@ -4330,7 +4330,7 @@
     },
     {
       "id": "atenea-031-2",
-      "name": "Polvo suelto- Banana 1ST Scene",
+      "name": "Polvo suelto - Banana 1ST Scene",
       "brand": "Atenea",
       "category": "Rostro",
       "section": "Rostro",
@@ -4348,7 +4348,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/atenea-031-2.webp",
-      "imageAlt": "Polvo suelto- Banana 1ST Scene de Atenea",
+      "imageAlt": "Polvo suelto - Banana 1ST Scene de Atenea",
       "imageSource": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/Atenea_Ecommerce_Oct_236087.jpg",
       "page": 31
     },
@@ -4949,7 +4949,7 @@
           "price": 29500
         },
         {
-          "label": "30ml",
+          "label": "30 ml",
           "price": 42500
         }
       ],
@@ -4962,7 +4962,7 @@
     },
     {
       "id": "atenea-041-1",
-      "name": "Brocha duo Base y productos en crema",
+      "name": "Brocha dúo Base y productos en crema",
       "brand": "Atenea",
       "category": "Brochas, accesorios y kits",
       "section": "Accesorios",
@@ -4970,7 +4970,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/atenea-041-1.webp",
-      "imageAlt": "Brocha duo Base y productos en crema de Atenea",
+      "imageAlt": "Brocha dúo Base y productos en crema de Atenea",
       "imageSource": "https://cdn.shopify.com/s/files/1/0741/6132/4314/files/EC_ATENEA_BROCHAS_FEBRERO_05459.jpg",
       "page": 41
     },
@@ -5130,7 +5130,7 @@
     },
     {
       "id": "prosa-047-1",
-      "name": "Pestañina red passion",
+      "name": "Pestañina Red Passion",
       "brand": "Prosa",
       "category": "Ojos y cejas",
       "section": "Ojos",
@@ -5138,7 +5138,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/prosa-047-1.webp",
-      "imageAlt": "Pestañina red passion de Prosa",
+      "imageAlt": "Pestañina Red Passion de Prosa",
       "imageSource": "https://static.wixstatic.com/media/7c5409_1a18d8185c074b238d1f5790cdbccfff~mv2.png",
       "page": 47
     },
@@ -5158,7 +5158,7 @@
     },
     {
       "id": "prosa-048-1",
-      "name": "Pestañina maxivolumen Borgoña",
+      "name": "Pestañina Maxivolumen Borgoña",
       "brand": "Prosa",
       "category": "Ojos y cejas",
       "section": "Ojos",
@@ -5166,7 +5166,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/prosa-048-1.webp",
-      "imageAlt": "Pestañina maxivolumen Borgoña de Prosa",
+      "imageAlt": "Pestañina Maxivolumen Borgoña de Prosa",
       "imageSource": "https://static.wixstatic.com/media/7c5409_11c8b5fc00024e77b65cbc616ad3f8c6~mv2.png",
       "page": 48
     },
@@ -5368,7 +5368,7 @@
     },
     {
       "id": "samy-050-1",
-      "name": "Rubor Compacto Velvet Glam Samy",
+      "name": "Rubor compacto Velvet Glam Samy",
       "brand": "Samy",
       "category": "Rostro",
       "section": "Rostro",
@@ -5376,14 +5376,14 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/samy-050-1.webp",
-      "imageAlt": "Rubor Compacto Velvet Glam Samy de Samy",
+      "imageAlt": "Rubor compacto Velvet Glam Samy de Samy",
       "imageSource": "https://samycosmetics.vteximg.com.br/arquivos/ids/158765/Rubor-compacto--1.jpg?v=639192266370500000",
       "gallery": [
         {
           "src": "assets/images/productos/samy-050-1-variantes.webp",
           "width": 720,
           "height": 231,
-          "alt": "Rubor Compacto Velvet Glam Samy: tonos y presentaciones según el catálogo"
+          "alt": "Rubor compacto Velvet Glam Samy: tonos y presentaciones según el catálogo"
         }
       ],
       "page": 50,
@@ -6261,7 +6261,7 @@
     },
     {
       "id": "lula-057-2",
-      "name": "Contorno de ojos Aloe Vera",
+      "name": "Contorno de ojos aloe vera",
       "brand": "Lula",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -6269,7 +6269,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/lula-057-2.webp",
-      "imageAlt": "Contorno de ojos Aloe Vera de Lula",
+      "imageAlt": "Contorno de ojos aloe vera de Lula",
       "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/OT_00200825_EC_LULA_AGOSTO07146.jpg",
       "page": 57
     },
@@ -6331,7 +6331,7 @@
     },
     {
       "id": "lula-058-2",
-      "name": "Parches de puntos negros x 8 Unidades",
+      "name": "Parches de puntos negros x 8 unidades",
       "brand": "Lula",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -6339,7 +6339,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/lula-058-2.webp",
-      "imageAlt": "Parches de puntos negros x 8 Unidades de Lula",
+      "imageAlt": "Parches de puntos negros x 8 unidades de Lula",
       "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/OT_00200825_EC_LULA_AGOSTO07044_715b5054-7f5c-4e69-a40a-869b6618274f.jpg",
       "page": 58
     },
@@ -6373,7 +6373,7 @@
     },
     {
       "id": "lula-060-1",
-      "name": "Tónico de Rosas",
+      "name": "Tónico de rosas",
       "brand": "Lula",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -6381,28 +6381,28 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/lula-060-1.webp",
-      "imageAlt": "Tónico de Rosas de Lula",
+      "imageAlt": "Tónico de rosas de Lula",
       "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Lula_EC_Sesion_N1_3303.jpg",
       "page": 60
     },
     {
       "id": "lula-061-1",
-      "name": "Kit de brochas Marshmallow X 13pcs",
+      "name": "Kit de brochas Marshmallow x 13 pcs",
       "brand": "Lula",
       "category": "Brochas, accesorios y kits",
       "section": "Accesorios",
       "price": 95500,
-      "description": "✨ Para el rostro: Brochas para base (como kabuki plana), polvos, rubor, contorno e iluminador (incluyendo mofetas o brochas de doble fibra para productos en crema y polvo).\n✨Para los ojos y detalles: Pinceles difuminadores en varios tamaños, brocha plana para sombras o corrector, y pincel diagonal para cejas o delineados.",
+      "description": "✨ Para el rostro: Brochas para base (como kabuki plana), polvos, rubor, contorno e iluminador (incluyendo mofetas o brochas de doble fibra para productos en crema y polvo).\n✨ Para los ojos y detalles: Pinceles difuminadores en varios tamaños, brocha plana para sombras o corrector, y pincel diagonal para cejas o delineados.",
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/lula-061-1.webp",
-      "imageAlt": "Kit de brochas Marshmallow X 13pcs de Lula",
+      "imageAlt": "Kit de brochas Marshmallow x 13 pcs de Lula",
       "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Lula_EC_Sesion_N1_3692.jpg",
       "page": 61
     },
     {
       "id": "lula-061-2",
-      "name": "Kit de brochas Uva X 14pcs",
+      "name": "Kit de brochas Uva x 14 pcs",
       "brand": "Lula",
       "category": "Brochas, accesorios y kits",
       "section": "Accesorios",
@@ -6411,7 +6411,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/lula-061-2.webp",
-      "imageAlt": "Kit de brochas Uva X 14pcs de Lula",
+      "imageAlt": "Kit de brochas Uva x 14 pcs de Lula",
       "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/1_1.jpg",
       "page": 61
     },
@@ -6916,7 +6916,7 @@
       "category": "Cuidado facial",
       "section": "Cuidado facial",
       "price": 37500,
-      "description": "Incluye: limpiador, tónico, sérum, loción, crema hidratante y contorno de ojos.\nNecesidad: Hidratación y anti - edad.",
+      "description": "Incluye: limpiador, tónico, sérum, loción, crema hidratante y contorno de ojos.\nNecesidad: Hidratación y antiedad.",
       "image": "assets/images/productos/bioaqua-069-2.webp",
       "imageWidth": 282,
       "imageHeight": 282,
@@ -6961,7 +6961,7 @@
       "category": "Cuidado facial",
       "section": "Cuidado facial",
       "price": 37500,
-      "description": "Incluye: limpiador facial, tónico, sérum, loción, crema hidratante y contorno de ojos.\nNecesidad: arrugas, poros y manchas",
+      "description": "Incluye: limpiador facial, tónico, sérum, loción, crema hidratante y contorno de ojos.\nNecesidad: Arrugas, poros y manchas",
       "image": "assets/images/productos/bioaqua-071-1.webp",
       "imageWidth": 285,
       "imageHeight": 285,
@@ -7085,7 +7085,7 @@
     },
     {
       "id": "bioaqua-076-1",
-      "name": "Serum de vitamina C",
+      "name": "Sérum de vitamina C",
       "brand": "Bioaqua",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7093,13 +7093,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/bioaqua-076-1.webp",
-      "imageAlt": "Serum de vitamina C de Bioaqua",
+      "imageAlt": "Sérum de vitamina C de Bioaqua",
       "imageSource": "https://bioaqua.com.co/wp-content/uploads/2023/07/Suero-vc-de-30ml.jpg",
       "page": 76
     },
     {
       "id": "bioaqua-076-2",
-      "name": "Serum de centella asiática",
+      "name": "Sérum de centella asiática",
       "brand": "Bioaqua",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7107,7 +7107,7 @@
       "image": "assets/images/productos/bioaqua-076-2.webp",
       "imageWidth": 199,
       "imageHeight": 199,
-      "imageAlt": "Serum de centella asiática de Bioaqua, fotografía del catálogo",
+      "imageAlt": "Sérum de centella asiática de Bioaqua, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 76",
       "page": 76
     },
@@ -7127,7 +7127,7 @@
     },
     {
       "id": "bioaqua-077-2",
-      "name": "Serum de ácido hialurónico",
+      "name": "Sérum de ácido hialurónico",
       "brand": "Bioaqua",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7135,13 +7135,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/bioaqua-077-2.webp",
-      "imageAlt": "Serum de ácido hialurónico de Bioaqua",
+      "imageAlt": "Sérum de ácido hialurónico de Bioaqua",
       "imageSource": "https://bioaqua.com.co/wp-content/uploads/2024/07/suero-HIDRATACION-intensiva.jpg",
       "page": 77
     },
     {
       "id": "bioaqua-078-1",
-      "name": "Serum de retinol",
+      "name": "Sérum de retinol",
       "brand": "Bioaqua",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7149,13 +7149,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/bioaqua-078-1.webp",
-      "imageAlt": "Serum de retinol de Bioaqua",
+      "imageAlt": "Sérum de retinol de Bioaqua",
       "imageSource": "https://bioaqua.com.co/wp-content/uploads/2024/02/Suero-retinol-bioaqua-Photoroom.png",
       "page": 78
     },
     {
       "id": "bioaqua-078-2",
-      "name": "Serum pure skin",
+      "name": "Sérum pure skin",
       "brand": "Bioaqua",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7163,7 +7163,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/bioaqua-078-2.webp",
-      "imageAlt": "Serum pure skin de Bioaqua",
+      "imageAlt": "Sérum pure skin de Bioaqua",
       "imageSource": "https://bioaqua.com.co/wp-content/uploads/2023/01/SUERO-Pure-skin-bioaqua-Photoroom.png",
       "page": 78
     },
@@ -7255,7 +7255,7 @@
     },
     {
       "id": "garnier-082-1",
-      "name": "Agua micelar pure active x 400 ml",
+      "name": "Agua micelar Pure Active x 400 ml",
       "brand": "Garnier",
       "category": "Cuidado facial",
       "section": "Cuidado facial",
@@ -7264,7 +7264,7 @@
       "image": "assets/images/productos/garnier-082-1.webp",
       "imageWidth": 252,
       "imageHeight": 252,
-      "imageAlt": "Agua micelar pure active x 400 ml de Garnier, fotografía del catálogo",
+      "imageAlt": "Agua micelar Pure Active x 400 ml de Garnier, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 82",
       "page": 82
     },
@@ -7300,7 +7300,7 @@
     },
     {
       "id": "milagros-083-2",
-      "name": "Shampoo con cebolla x450 ml (con péptidos)",
+      "name": "Shampoo con cebolla x 450 ml (con péptidos)",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7309,7 +7309,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-083-2.webp",
-      "imageAlt": "Shampoo con cebolla x450 ml (con péptidos) de Milagros",
+      "imageAlt": "Shampoo con cebolla x 450 ml (con péptidos) de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/shampoo_crecimiento_con_extractos_de_cebolla_y_peptidos_copia_jpg.jpg",
       "page": 83
     },
@@ -7375,7 +7375,7 @@
     },
     {
       "id": "milagros-086-1",
-      "name": "Acondicionador ultra nutritivo x100 ml",
+      "name": "Acondicionador ultra nutritivo x 100 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7384,13 +7384,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-086-1.webp",
-      "imageAlt": "Acondicionador ultra nutritivo x100 ml de Milagros",
+      "imageAlt": "Acondicionador ultra nutritivo x 100 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/aco_ultra.jpg",
       "page": 86
     },
     {
       "id": "milagros-086-2",
-      "name": "Acondicionador milagro herbal x100 ml",
+      "name": "Acondicionador milagro herbal x 100 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7399,13 +7399,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-086-2.webp",
-      "imageAlt": "Acondicionador milagro herbal x100 ml de Milagros",
+      "imageAlt": "Acondicionador milagro herbal x 100 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/aco_herbal.jpg",
       "page": 86
     },
     {
       "id": "milagros-087-1",
-      "name": "Tratamiento Emergencia Capilar x450 ml",
+      "name": "Tratamiento emergencia capilar x 450 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7414,7 +7414,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-087-1.webp",
-      "imageAlt": "Tratamiento Emergencia Capilar x450 ml de Milagros",
+      "imageAlt": "Tratamiento emergencia capilar x 450 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/tratamiento_emergencia_capilar.jpg",
       "page": 87
     },
@@ -7435,7 +7435,7 @@
     },
     {
       "id": "milagros-088-1",
-      "name": "Tratamiento capilar a base de frutas x450 ml",
+      "name": "Tratamiento capilar a base de frutas x 450 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7444,13 +7444,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-088-1.webp",
-      "imageAlt": "Tratamiento capilar a base de frutas x450 ml de Milagros",
+      "imageAlt": "Tratamiento capilar a base de frutas x 450 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/frutas-fondo-blanco_1.jpg",
       "page": 88
     },
     {
       "id": "milagros-088-2",
-      "name": "Doypack tratamiento capilar a base de frutas x100 ml",
+      "name": "Doypack tratamiento capilar a base de frutas x 100 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7459,13 +7459,13 @@
       "image": "assets/images/productos/milagros-088-2.webp",
       "imageWidth": 276,
       "imageHeight": 276,
-      "imageAlt": "Doypack tratamiento capilar a base de frutas x100 ml de Milagros, fotografía del catálogo",
+      "imageAlt": "Doypack tratamiento capilar a base de frutas x 100 ml de Milagros, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 88",
       "page": 88
     },
     {
       "id": "milagros-089-1",
-      "name": "Doypack bio - repolarizador capilar x100 gr",
+      "name": "Doypack bio-repolarizador capilar x 100 gr",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7474,13 +7474,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-089-1.webp",
-      "imageAlt": "Doypack bio - repolarizador capilar x100 gr de Milagros",
+      "imageAlt": "Doypack bio-repolarizador capilar x 100 gr de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/Doypack-Bio-ambientacion-fondo-blanco.png",
       "page": 89
     },
     {
       "id": "milagros-089-2",
-      "name": "Doypack tratamiento emergencia capilar x100 gr",
+      "name": "Doypack tratamiento emergencia capilar x 100 gr",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7489,13 +7489,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-089-2.webp",
-      "imageAlt": "Doypack tratamiento emergencia capilar x100 gr de Milagros",
+      "imageAlt": "Doypack tratamiento emergencia capilar x 100 gr de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/Doypack-Emergencia-fondo-blanco.png",
       "page": 89
     },
     {
       "id": "milagros-090-1",
-      "name": "Tratamiento bio - repolarizador capilar x100 ml",
+      "name": "Tratamiento bio-repolarizador capilar x 100 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7504,13 +7504,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-090-1.webp",
-      "imageAlt": "Tratamiento bio - repolarizador capilar x100 ml de Milagros",
+      "imageAlt": "Tratamiento bio-repolarizador capilar x 100 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/repo.jpg",
       "page": 90
     },
     {
       "id": "milagros-090-2",
-      "name": "Tratamiento a base de frutas x100 ml",
+      "name": "Tratamiento a base de frutas x 100 ml",
       "brand": "Milagros",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7519,7 +7519,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/milagros-090-2.webp",
-      "imageAlt": "Tratamiento a base de frutas x100 ml de Milagros",
+      "imageAlt": "Tratamiento a base de frutas x 100 ml de Milagros",
       "imageSource": "https://cdn.shopify.com/s/files/1/0707/3962/4152/files/frutas.jpg",
       "page": 90
     },
@@ -7849,7 +7849,7 @@
     },
     {
       "id": "lehit-100-1",
-      "name": "Tratamiento aceite de aguacate x30 gr",
+      "name": "Tratamiento aceite de aguacate x 30 gr",
       "brand": "Lehit",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7858,13 +7858,13 @@
       "image": "assets/images/productos/lehit-100-1.webp",
       "imageWidth": 273,
       "imageHeight": 273,
-      "imageAlt": "Tratamiento aceite de aguacate x30 gr de Lehit, fotografía del catálogo",
+      "imageAlt": "Tratamiento aceite de aguacate x 30 gr de Lehit, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 100",
       "page": 100
     },
     {
       "id": "lehit-100-2",
-      "name": "Tratamiento complejo biológico con queratina x30gr",
+      "name": "Tratamiento complejo biológico con queratina x 30 gr",
       "brand": "Lehit",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7873,13 +7873,13 @@
       "imageWidth": 674,
       "imageHeight": 674,
       "image": "assets/images/productos-hd/lehit-100-2.webp",
-      "imageAlt": "Tratamiento complejo biológico con queratina x30gr de Lehit",
+      "imageAlt": "Tratamiento complejo biológico con queratina x 30 gr de Lehit",
       "imageSource": "https://cdn.shopify.com/s/files/1/0288/2725/4866/products/Capturadepantallacomplex.png",
       "page": 100
     },
     {
       "id": "lehit-101-1",
-      "name": "Tratamiento cebolla y jengibre x30 gr",
+      "name": "Tratamiento cebolla y jengibre x 30 gr",
       "brand": "Lehit",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7888,13 +7888,13 @@
       "image": "assets/images/productos/lehit-101-1.webp",
       "imageWidth": 276,
       "imageHeight": 276,
-      "imageAlt": "Tratamiento cebolla y jengibre x30 gr de Lehit, fotografía del catálogo",
+      "imageAlt": "Tratamiento cebolla y jengibre x 30 gr de Lehit, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 101",
       "page": 101
     },
     {
       "id": "lehit-101-2",
-      "name": "Tratamiento capullo de gusano de seda x30gr",
+      "name": "Tratamiento capullo de gusano de seda x 30 gr",
       "brand": "Lehit",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -7903,7 +7903,7 @@
       "imageWidth": 731,
       "imageHeight": 731,
       "image": "assets/images/productos-hd/lehit-101-2.webp",
-      "imageAlt": "Tratamiento capullo de gusano de seda x30gr de Lehit",
+      "imageAlt": "Tratamiento capullo de gusano de seda x 30 gr de Lehit",
       "imageSource": "https://cdn.shopify.com/s/files/1/0288/2725/4866/products/D008TTOGUSANODESEDADISP20USACHET_SACHET.jpg",
       "page": 101
     },
@@ -8059,7 +8059,7 @@
     },
     {
       "id": "leche-pal-pelo-107-1",
-      "name": "Mascarilla Regenerador Intenso 7 Oleos x 800 ml",
+      "name": "Mascarilla Regenerador Intenso 7 Óleos x 800 ml",
       "brand": "Leche pal pelo",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -8068,7 +8068,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/leche-pal-pelo-107-1.webp",
-      "imageAlt": "Mascarilla Regenerador Intenso 7 Oleos x 800 ml de Leche pal pelo",
+      "imageAlt": "Mascarilla Regenerador Intenso 7 Óleos x 800 ml de Leche pal pelo",
       "imageSource": "https://cdn.shopify.com/s/files/1/0575/8933/4187/files/MASCARILLA_7_OLEOS_FRONTAL_1.png",
       "page": 107
     },
@@ -8089,7 +8089,7 @@
     },
     {
       "id": "leche-pal-pelo-108-1",
-      "name": "Mascarilla Regenerador Intenso 7 Oleos x 40 ml",
+      "name": "Mascarilla Regenerador Intenso 7 Óleos x 40 ml",
       "brand": "Leche pal pelo",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -8098,7 +8098,7 @@
       "image": "assets/images/productos/leche-pal-pelo-108-1.webp",
       "imageWidth": 288,
       "imageHeight": 288,
-      "imageAlt": "Mascarilla Regenerador Intenso 7 Oleos x 40 ml de Leche pal pelo, fotografía del catálogo",
+      "imageAlt": "Mascarilla Regenerador Intenso 7 Óleos x 40 ml de Leche pal pelo, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 108",
       "page": 108
     },
@@ -8119,7 +8119,7 @@
     },
     {
       "id": "leche-pal-pelo-109-1",
-      "name": "Termoprotector líquido X 250 ml",
+      "name": "Termoprotector líquido x 250 ml",
       "brand": "Leche pal pelo",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -8128,7 +8128,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/leche-pal-pelo-109-1.webp",
-      "imageAlt": "Termoprotector líquido X 250 ml de Leche pal pelo",
+      "imageAlt": "Termoprotector líquido x 250 ml de Leche pal pelo",
       "imageSource": "https://cdn.shopify.com/s/files/1/0575/8933/4187/files/TERMOLIQUIDO.png",
       "page": 109
     },
@@ -8359,7 +8359,7 @@
     },
     {
       "id": "ole-117-1",
-      "name": "Acondicionador purificante anti-grasa x 500 ml",
+      "name": "Acondicionador purificante antigrasa x 500 ml",
       "brand": "Olé",
       "category": "Cuidado capilar",
       "section": "Cuidado capilar",
@@ -8368,7 +8368,7 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/ole-117-1.webp",
-      "imageAlt": "Acondicionador purificante anti-grasa x 500 ml de Olé",
+      "imageAlt": "Acondicionador purificante antigrasa x 500 ml de Olé",
       "imageSource": "https://cdn.shopify.com/s/files/1/0739/1785/7947/files/7709071982156.png",
       "page": 117
     },
@@ -8416,27 +8416,27 @@
     },
     {
       "id": "nude-119-1",
-      "name": "Protector solar Spf30 40 ml",
+      "name": "Protector solar SPF 30 40 ml",
       "brand": "Nude",
       "category": "Cuidado facial",
       "price": 20000,
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/nude-119-1.webp",
-      "imageAlt": "Protector solar Spf30 40 ml de Nude",
+      "imageAlt": "Protector solar SPF 30 40 ml de Nude",
       "imageSource": "https://nude.com.co/wp-content/uploads/2022/06/PB0040664_1_NP.webp",
       "page": 119
     },
     {
       "id": "nude-119-2",
-      "name": "Autobronceador Doypack 200ml",
+      "name": "Autobronceador Doypack 200 ml",
       "brand": "Nude",
       "category": "Cuidado corporal",
       "price": 36000,
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/nude-119-2.webp",
-      "imageAlt": "Autobronceador Doypack 200ml de Nude",
+      "imageAlt": "Autobronceador Doypack 200 ml de Nude",
       "imageSource": "https://nude.com.co/wp-content/uploads/2022/06/PB0048814_1_NP.webp",
       "page": 119
     },
@@ -8685,7 +8685,7 @@
     },
     {
       "id": "nivea-124-2",
-      "name": "Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 Ml",
+      "name": "Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 ml",
       "brand": "Nivea",
       "category": "Cuidado corporal",
       "price": 64000,
@@ -8693,13 +8693,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/nivea-124-2.webp",
-      "imageAlt": "Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 Ml de Nivea",
+      "imageAlt": "Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 ml de Nivea",
       "imageSource": "https://img.nivea.com/-/media/miscellaneous/media-center-items/7/2/6/89438cef059944f4863b4cff51575421-web_1010x1180_transparent_png.png",
       "page": 124
     },
     {
       "id": "nivea-125-1",
-      "name": "Crema Nivea Corporal Reafirmante Q10 Creatina x 400 ml",
+      "name": "Crema corporal Nivea reafirmante Q10 Creatina x 400 ml",
       "brand": "Nivea",
       "category": "Cuidado corporal",
       "price": 42500,
@@ -8707,7 +8707,7 @@
       "image": "assets/images/productos/nivea-125-1.webp",
       "imageWidth": 283,
       "imageHeight": 283,
-      "imageAlt": "Crema Nivea Corporal Reafirmante Q10 Creatina x 400 ml de Nivea, fotografía del catálogo",
+      "imageAlt": "Crema corporal Nivea reafirmante Q10 Creatina x 400 ml de Nivea, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 125",
       "page": 125
     },
@@ -8727,7 +8727,7 @@
     },
     {
       "id": "nivea-126-1",
-      "name": "Desodorante aclarado natural Classic Touch x 50ml",
+      "name": "Desodorante aclarado natural Classic Touch x 50 ml",
       "brand": "Nivea",
       "category": "Cuidado corporal",
       "price": 13000,
@@ -8735,7 +8735,7 @@
       "image": "assets/images/productos/nivea-126-1.webp",
       "imageWidth": 264,
       "imageHeight": 264,
-      "imageAlt": "Desodorante aclarado natural Classic Touch x 50ml de Nivea, fotografía del catálogo",
+      "imageAlt": "Desodorante aclarado natural Classic Touch x 50 ml de Nivea, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 126",
       "page": 126
     },
@@ -8755,7 +8755,7 @@
     },
     {
       "id": "nivea-127-1",
-      "name": "Desodorante men Invisible Black & White x 50ml",
+      "name": "Desodorante men Invisible Black & White x 50 ml",
       "brand": "Nivea",
       "category": "Cuidado corporal",
       "price": 15000,
@@ -8763,13 +8763,13 @@
       "imageWidth": 800,
       "imageHeight": 800,
       "image": "assets/images/productos-hd/nivea-127-1.webp",
-      "imageAlt": "Desodorante men Invisible Black & White x 50ml de Nivea",
+      "imageAlt": "Desodorante men Invisible Black & White x 50 ml de Nivea",
       "imageSource": "https://img.nivea.com/-/media/miscellaneous/media-center-items/b/8/c/e70ab2d0be264db9ae31c11b3b13cf25-web_1010x1180_transparent_png.png",
       "page": 127
     },
     {
       "id": "nivea-127-2",
-      "name": "Desodorante dama Invisible Black & White x 50ml",
+      "name": "Desodorante dama Invisible Black & White x 50 ml",
       "brand": "Nivea",
       "category": "Cuidado corporal",
       "price": 15000,
@@ -8777,7 +8777,7 @@
       "image": "assets/images/productos/nivea-127-2.webp",
       "imageWidth": 327,
       "imageHeight": 327,
-      "imageAlt": "Desodorante dama Invisible Black & White x 50ml de Nivea, fotografía del catálogo",
+      "imageAlt": "Desodorante dama Invisible Black & White x 50 ml de Nivea, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 127",
       "page": 127
     },
@@ -8976,7 +8976,7 @@
     },
     {
       "id": "fantiluna-130-2",
-      "name": "Exfoliante corporal x 220ml",
+      "name": "Exfoliante corporal x 220 ml",
       "brand": "Fantiluna",
       "category": "Cuidado corporal",
       "price": 23000,
@@ -8984,14 +8984,14 @@
       "image": "assets/images/productos/fantiluna-130-2.webp",
       "imageWidth": 267,
       "imageHeight": 267,
-      "imageAlt": "Exfoliante corporal x 220ml de Fantiluna, fotografía del catálogo",
+      "imageAlt": "Exfoliante corporal x 220 ml de Fantiluna, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 130",
       "gallery": [
         {
           "src": "assets/images/productos/fantiluna-130-2-variantes.webp",
           "width": 720,
           "height": 415,
-          "alt": "Exfoliante corporal x 220ml: tonos y presentaciones según el catálogo"
+          "alt": "Exfoliante corporal x 220 ml: tonos y presentaciones según el catálogo"
         }
       ],
       "page": 130,

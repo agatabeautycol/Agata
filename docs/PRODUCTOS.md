@@ -7,7 +7,7 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | ID | Producto | Marca | Categoría | Referencia | Precio | Imagen | Pág. |
 | -- | -------- | ----- | --------- | ---------- | ------ | ------ | ---: |
 | `montoc-003-1` | Base Glow Filter | Montoc | Rostro | — | $57.000 | `montoc-003-1.webp` | 3 |
-| `montoc-003-2` | Polvos Translúcidos | Montoc | Rostro | — | 5gr: $27.000 · 10gr: $33.000 · 30gr: $62.000 | `montoc-003-2.webp` | 3 |
+| `montoc-003-2` | Polvos Translúcidos | Montoc | Rostro | — | 5 gr: $27.000 · 10 gr: $33.000 · 30 gr: $62.000 | `montoc-003-2.webp` | 3 |
 | `montoc-004-1` | Paleta Light Set | Montoc | Rostro | — | $56.000 | `montoc-004-1.webp` | 4 |
 | `montoc-004-2` | Rubor líquido radiante Glow Filter | Montoc | Rostro | — | $41.000 | `montoc-004-2.webp` | 4 |
 | `montoc-005-1` | Bronzer Drops Light | Montoc | Rostro | — | $30.500 | `montoc-005-1.webp` | 5 |
@@ -15,8 +15,8 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `montoc-006-1` | Paleta Harmony x6 | Montoc | Ojos y cejas | — | $36.500 | `montoc-006-1.webp` | 6 |
 | `montoc-006-2` | Brow Wax Ultra Fijador de cejas | Montoc | Ojos y cejas | — | $26.500 | `montoc-006-2.webp` | 6 |
 | `montoc-007-1` | Lápiz delineador de labios | Montoc | Labios | — | $13.000 | `montoc-007-1.webp` | 7 |
-| `montoc-007-2` | Hidratante de Labios Lippie Balm | Montoc | Labios | — | $15.500 | `montoc-007-2.webp` | 7 |
-| `montoc-008-1` | Fijador de maquillaje Dixy Fix | Montoc | Preparación y fijación | — | 10ml: $10.500 · 30ml: $27.500 · 80ml: $39.000 · 200ml: $75.000 | `montoc-008-1.webp` | 8 |
+| `montoc-007-2` | Hidratante de labios Lippie Balm | Montoc | Labios | — | $15.500 | `montoc-007-2.webp` | 7 |
+| `montoc-008-1` | Fijador de maquillaje Dixy Fix | Montoc | Preparación y fijación | — | 10 ml: $10.500 · 30 ml: $27.500 · 80 ml: $39.000 · 200 ml: $75.000 | `montoc-008-1.webp` | 8 |
 | `montoc-009-1` | Set de Borlas | Montoc | Brochas, accesorios y kits | — | $11.500 | `montoc-009-1.webp` | 9 |
 | `montoc-009-2` | Kit de brochas de maquillaje Fluffy x 10 | Montoc | Brochas, accesorios y kits | — | $54.000 | `montoc-009-2.webp` | 9 |
 | `montoc-010-1` | Esponja mini para difuminar maquillaje | Montoc | Brochas, accesorios y kits | — | $4.500 | `montoc-010-1.webp` | 10 |
@@ -39,7 +39,7 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `bloomshell-019-1` | Bloom Termo | Bloomshell | Brochas, accesorios y kits | — | $127.000 | `bloomshell-019-1.webp` | 19 |
 | `bloomshell-019-2` | Bloom porta cosméticos | Bloomshell | Brochas, accesorios y kits | — | $18.500 | `bloomshell-019-2.webp` | 19 |
 | `bloomshell-020-1` | Kit Kiss Love | Bloomshell | Brochas, accesorios y kits | — | $105.000 | `bloomshell-020-1.webp` | 20 |
-| `bloomshell-021-1` | Beauty Blender Xl | Bloomshell | Brochas, accesorios y kits | — | $9.000 | `bloomshell-021-1.webp` | 21 |
+| `bloomshell-021-1` | Beauty Blender XL | Bloomshell | Brochas, accesorios y kits | — | $9.000 | `bloomshell-021-1.webp` | 21 |
 | `bloomshell-021-2` | Bloom Blender Bliss | Bloomshell | Brochas, accesorios y kits | — | $13.500 | `bloomshell-021-2.webp` | 21 |
 | `girly-022-1` | Gel hidratante con aloe vera | Girly | Cuidado facial | — | 30 ml: $17.500 · 200 ml: $31.500 | `girly-022-1.webp` | 22 |
 | `girly-022-2` | Girly TINT Labios y mejillas | Girly | Labios | — | $21.000 | `girly-022-2.webp` | 22 |
@@ -59,10 +59,10 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `majikal-029-1` | Polvos sueltos - 4 tonos | Majikal | Rostro | — | Mini Matte: $28.000 · Mini Glowy: $28.000 · Grande Matte: $45.000 · Grande Glowy: $45.000 | `majikal-029-1.webp` | 29 |
 | `majikal-029-2` | Magic Pen | Majikal | Labios | — | $17.500 | `majikal-029-2.webp` | 29 |
 | `majikal-029-3` | Shiny Lip Oil | Majikal | Labios | — | $22.000 | `majikal-029-3.webp` | 29 |
-| `atenea-030-1` | Base de maquillaje 1ST Scene | Atenea | Rostro | — | 30ml: $48.500 · 50 ml: $63.500 | `atenea-030-1.webp` | 30 |
+| `atenea-030-1` | Base de maquillaje 1ST Scene | Atenea | Rostro | — | 30 ml: $48.500 · 50 ml: $63.500 | `atenea-030-1.webp` | 30 |
 | `atenea-030-2` | Serum Tinted 1ST Scene | Atenea | Rostro | — | $63.500 | `atenea-030-2.webp` | 30 |
 | `atenea-031-1` | Polvo en gel matificante Matterpowder | Atenea | Rostro | — | $43.000 | `atenea-031-1.webp` | 31 |
-| `atenea-031-2` | Polvo suelto- Banana 1ST Scene | Atenea | Rostro | — | 9 gr: $35.500 · 30 gr: $72.500 | `atenea-031-2.webp` | 31 |
+| `atenea-031-2` | Polvo suelto - Banana 1ST Scene | Atenea | Rostro | — | 9 gr: $35.500 · 30 gr: $72.500 | `atenea-031-2.webp` | 31 |
 | `atenea-032-1` | Rubor compacto 1ST Scene | Atenea | Rostro | — | $30.500 | `atenea-032-1.webp` | 32 |
 | `atenea-032-2` | Rubor cremoso en barra | Atenea | Rostro | — | $40.000 | `atenea-032-2.webp` | 32 |
 | `atenea-033-1` | Bronzer cremoso en barra | Atenea | Rostro | — | $40.000 | `atenea-033-1.webp` | 33 |
@@ -77,8 +77,8 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `atenea-038-1` | Delineador de cejas | Atenea | Ojos y cejas | — | $24.500 | `atenea-038-1.webp` | 38 |
 | `atenea-039-1` | Lápiz delineador Color pencil | Atenea | Labios | — | $12.000 | `atenea-039-1.webp` | 39 |
 | `atenea-039-2` | Lip Balm Mask | Atenea | Labios | — | $33.000 | `atenea-039-2.webp` | 39 |
-| `atenea-040-1` | Primer Gummy | Atenea | Preparación y fijación | — | 15 ml: $29.500 · 30ml: $42.500 | `atenea-040-1.webp` | 40 |
-| `atenea-041-1` | Brocha duo Base y productos en crema | Atenea | Brochas, accesorios y kits | — | $30.500 | `atenea-041-1.webp` | 41 |
+| `atenea-040-1` | Primer Gummy | Atenea | Preparación y fijación | — | 15 ml: $29.500 · 30 ml: $42.500 | `atenea-040-1.webp` | 40 |
+| `atenea-041-1` | Brocha dúo Base y productos en crema | Atenea | Brochas, accesorios y kits | — | $30.500 | `atenea-041-1.webp` | 41 |
 | `atenea-041-2` | Beauty sponge | Atenea | Brochas, accesorios y kits | — | $16.000 | `atenea-041-2.webp` | 41 |
 | `atenea-042-1` | Encrespador Focus | Atenea | Brochas, accesorios y kits | — | $9.500 | `atenea-042-1.webp` | 42 |
 | `atenea-042-2` | Mini beauty sponge trio | Atenea | Brochas, accesorios y kits | — | $10.000 | `atenea-042-2.webp` | 42 |
@@ -90,13 +90,13 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `prosa-045-2` | Pestañina Sensual Love | Prosa | Ojos y cejas | — | $21.500 | `prosa-045-2.webp` | 45 |
 | `prosa-046-1` | Pestañina con aceite de mamey | Prosa | Ojos y cejas | — | $21.500 | `prosa-046-1.webp` | 46 |
 | `prosa-046-2` | Pestañina con aceite de aguacate | Prosa | Ojos y cejas | — | $21.500 | `prosa-046-2.webp` | 46 |
-| `prosa-047-1` | Pestañina red passion | Prosa | Ojos y cejas | — | $21.500 | `prosa-047-1.webp` | 47 |
+| `prosa-047-1` | Pestañina Red Passion | Prosa | Ojos y cejas | — | $21.500 | `prosa-047-1.webp` | 47 |
 | `prosa-047-2` | Aceite para pestañas | Prosa | Ojos y cejas | — | $22.000 | `prosa-047-2.webp` | 47 |
-| `prosa-048-1` | Pestañina maxivolumen Borgoña | Prosa | Ojos y cejas | — | $21.500 | `prosa-048-1.webp` | 48 |
+| `prosa-048-1` | Pestañina Maxivolumen Borgoña | Prosa | Ojos y cejas | — | $21.500 | `prosa-048-1.webp` | 48 |
 | `prosa-048-2` | Tratamiento en máscara para pestañas y cejas | Prosa | Ojos y cejas | — | $21.000 | `prosa-048-2.webp` | 48 |
 | `samy-049-1` | Polvo suelto | Samy | Rostro | — | Pequeño: $21.500 · Normal: $24.000 | `samy-049-1.webp` | 49 |
 | `samy-049-2` | Rubor en barra Velvet Glam | Samy | Rostro | — | $16.000 | `samy-049-2.webp` | 49 |
-| `samy-050-1` | Rubor Compacto Velvet Glam Samy | Samy | Rostro | — | $25.000 | `samy-050-1.webp` | 50 |
+| `samy-050-1` | Rubor compacto Velvet Glam Samy | Samy | Rostro | — | $25.000 | `samy-050-1.webp` | 50 |
 | `samy-050-2` | Rubor 2 en 1 Sunset Glam Samy | Samy | Rostro | — | $28.000 | `samy-050-2.webp` | 50 |
 | `samy-051-1` | Tinta en crema Lip Blush | Samy | Rostro | — | $21.500 | `samy-051-1.webp` | 51 |
 | `samy-051-2` | Contorno en barra Velvet Glam | Samy | Rostro | — | $16.000 | `samy-051-2.webp` | 51 |
@@ -110,14 +110,14 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `lula-056-1` | Aceite para labios con charm | Lula | Labios | — | $18.000 | `lula-056-1.webp` | 56 |
 | `lula-056-2` | Bálsamo de labios | Lula | Labios | — | $12.000 | `lula-056-2.webp` | 56 |
 | `lula-057-1` | Bálsamo desmaquillante | Lula | Cuidado facial | — | $18.000 | `lula-057-1.webp` | 57 |
-| `lula-057-2` | Contorno de ojos Aloe Vera | Lula | Cuidado facial | — | $18.500 | `lula-057-2.webp` | 57 |
+| `lula-057-2` | Contorno de ojos aloe vera | Lula | Cuidado facial | — | $18.500 | `lula-057-2.webp` | 57 |
 | `lula-058-1` | Toallas húmedas desmaquillantes | Lula | Cuidado facial | — | $10.000 | `lula-058-1.webp` | 58 |
-| `lula-058-2` | Parches de puntos negros x 8 Unidades | Lula | Cuidado facial | — | $12.500 | `lula-058-2.webp` | 58 |
+| `lula-058-2` | Parches de puntos negros x 8 unidades | Lula | Cuidado facial | — | $12.500 | `lula-058-2.webp` | 58 |
 | `lula-059-1` | Hidratante facial de noche con ceramidas | Lula | Cuidado facial | — | $27.500 | `lula-059-1.webp` | 59 |
 | `lula-059-2` | Hidratante facial de día con ceramidas | Lula | Cuidado facial | — | $23.500 | `lula-059-2.webp` | 59 |
-| `lula-060-1` | Tónico de Rosas | Lula | Cuidado facial | — | $23.500 | `lula-060-1.webp` | 60 |
-| `lula-061-1` | Kit de brochas Marshmallow X 13pcs | Lula | Brochas, accesorios y kits | — | $95.500 | `lula-061-1.webp` | 61 |
-| `lula-061-2` | Kit de brochas Uva X 14pcs | Lula | Brochas, accesorios y kits | — | $118.500 | `lula-061-2.webp` | 61 |
+| `lula-060-1` | Tónico de rosas | Lula | Cuidado facial | — | $23.500 | `lula-060-1.webp` | 60 |
+| `lula-061-1` | Kit de brochas Marshmallow x 13 pcs | Lula | Brochas, accesorios y kits | — | $95.500 | `lula-061-1.webp` | 61 |
+| `lula-061-2` | Kit de brochas Uva x 14 pcs | Lula | Brochas, accesorios y kits | — | $118.500 | `lula-061-2.webp` | 61 |
 | `raquel-062-1` | Polvo suelto traslúcido mate minerals con avena y trigo | Raquel | Rostro | — | $18.500 | `raquel-062-1.webp` | 62 |
 | `og-063-1` | Base Aqua smooth | OG | Rostro | — | $38.500 | `og-063-1.webp` | 63 |
 | `og-063-2` | Base Stay matte | OG | Rostro | — | $45.500 | `og-063-2.webp` | 63 |
@@ -144,36 +144,36 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `bioaqua-074-2` | Tónico de centella asiática | Bioaqua | Cuidado facial | — | $9.500 | `bioaqua-074-2.webp` | 74 |
 | `bioaqua-075-1` | Tónico de arroz | Bioaqua | Cuidado facial | — | $9.500 | `bioaqua-075-1.webp` | 75 |
 | `bioaqua-075-2` | Tónico de ácido hialurónico | Bioaqua | Cuidado facial | — | $9.500 | `bioaqua-075-2.webp` | 75 |
-| `bioaqua-076-1` | Serum de vitamina C | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-076-1.webp` | 76 |
-| `bioaqua-076-2` | Serum de centella asiática | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-076-2.webp` | 76 |
+| `bioaqua-076-1` | Sérum de vitamina C | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-076-1.webp` | 76 |
+| `bioaqua-076-2` | Sérum de centella asiática | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-076-2.webp` | 76 |
 | `bioaqua-077-1` | Esencia de arroz | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-077-1.webp` | 77 |
-| `bioaqua-077-2` | Serum de ácido hialurónico | Bioaqua | Cuidado facial | — | $10.500 | `bioaqua-077-2.webp` | 77 |
-| `bioaqua-078-1` | Serum de retinol | Bioaqua | Cuidado facial | — | $10.500 | `bioaqua-078-1.webp` | 78 |
-| `bioaqua-078-2` | Serum pure skin | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-078-2.webp` | 78 |
+| `bioaqua-077-2` | Sérum de ácido hialurónico | Bioaqua | Cuidado facial | — | $10.500 | `bioaqua-077-2.webp` | 77 |
+| `bioaqua-078-1` | Sérum de retinol | Bioaqua | Cuidado facial | — | $10.500 | `bioaqua-078-1.webp` | 78 |
+| `bioaqua-078-2` | Sérum pure skin | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-078-2.webp` | 78 |
 | `bioaqua-079-1` | Crema hidratante con vitamina C | Bioaqua | Cuidado facial | — | $12.500 | `bioaqua-079-1.webp` | 79 |
 | `bioaqua-079-2` | Crema hidratante con centella asiática | Bioaqua | Cuidado facial | — | $15.500 | `bioaqua-079-2.webp` | 79 |
 | `bioaqua-080-1` | Crema hidratante de arroz | Bioaqua | Cuidado facial | — | $15.500 | `bioaqua-080-1.webp` | 80 |
 | `bioaqua-080-2` | Crema hidratante con ácido hialurónico | Bioaqua | Cuidado facial | — | $15.500 | `bioaqua-080-2.webp` | 80 |
 | `garnier-081-1` | Agua micelar todo en 1 Rosada x 400 ml | Garnier | Cuidado facial | — | $29.000 | `garnier-081-1.webp` | 81 |
 | `garnier-081-2` | Agua micelar todo en 1 Rosada x 100 ml | Garnier | Cuidado facial | — | $13.500 | `garnier-081-2.webp` | 81 |
-| `garnier-082-1` | Agua micelar pure active x 400 ml | Garnier | Cuidado facial | — | $35.000 | `garnier-082-1.webp` | 82 |
+| `garnier-082-1` | Agua micelar Pure Active x 400 ml | Garnier | Cuidado facial | — | $35.000 | `garnier-082-1.webp` | 82 |
 | `garnier-082-2` | Agua micelar con vitamina C x 400 ml | Garnier | Cuidado facial | — | $36.000 | `garnier-082-2.webp` | 82 |
 | `milagros-083-1` | Shampoo herbal x 500 ml (con romero y jengibre) | Milagros | Cuidado capilar | — | $35.500 | `milagros-083-1.webp` | 83 |
-| `milagros-083-2` | Shampoo con cebolla x450 ml (con péptidos) | Milagros | Cuidado capilar | — | $38.500 | `milagros-083-2.webp` | 83 |
+| `milagros-083-2` | Shampoo con cebolla x 450 ml (con péptidos) | Milagros | Cuidado capilar | — | $38.500 | `milagros-083-2.webp` | 83 |
 | `milagros-084-1` | Shampoo magia x 450 ml (ácido hialurónico) | Milagros | Cuidado capilar | — | $35.500 | `milagros-084-1.webp` | 84 |
 | `milagros-084-2` | Shampoo anticaspa x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-084-2.webp` | 84 |
 | `milagros-085-1` | Acondicionador ultra nutritivo x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-085-1.webp` | 85 |
 | `milagros-085-2` | Acondicionador milagro herbal x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-085-2.webp` | 85 |
-| `milagros-086-1` | Acondicionador ultra nutritivo x100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-086-1.webp` | 86 |
-| `milagros-086-2` | Acondicionador milagro herbal x100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-086-2.webp` | 86 |
-| `milagros-087-1` | Tratamiento Emergencia Capilar x450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-087-1.webp` | 87 |
+| `milagros-086-1` | Acondicionador ultra nutritivo x 100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-086-1.webp` | 86 |
+| `milagros-086-2` | Acondicionador milagro herbal x 100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-086-2.webp` | 86 |
+| `milagros-087-1` | Tratamiento emergencia capilar x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-087-1.webp` | 87 |
 | `milagros-087-2` | Tratamiento nutrición y crecimiento x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-087-2.webp` | 87 |
-| `milagros-088-1` | Tratamiento capilar a base de frutas x450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-088-1.webp` | 88 |
-| `milagros-088-2` | Doypack tratamiento capilar a base de frutas x100 ml | Milagros | Cuidado capilar | — | $12.500 | `milagros-088-2.webp` | 88 |
-| `milagros-089-1` | Doypack bio - repolarizador capilar x100 gr | Milagros | Cuidado capilar | — | $12.500 | `milagros-089-1.webp` | 89 |
-| `milagros-089-2` | Doypack tratamiento emergencia capilar x100 gr | Milagros | Cuidado capilar | — | $12.500 | `milagros-089-2.webp` | 89 |
-| `milagros-090-1` | Tratamiento bio - repolarizador capilar x100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-090-1.webp` | 90 |
-| `milagros-090-2` | Tratamiento a base de frutas x100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-090-2.webp` | 90 |
+| `milagros-088-1` | Tratamiento capilar a base de frutas x 450 ml | Milagros | Cuidado capilar | — | $35.500 | `milagros-088-1.webp` | 88 |
+| `milagros-088-2` | Doypack tratamiento capilar a base de frutas x 100 ml | Milagros | Cuidado capilar | — | $12.500 | `milagros-088-2.webp` | 88 |
+| `milagros-089-1` | Doypack bio-repolarizador capilar x 100 gr | Milagros | Cuidado capilar | — | $12.500 | `milagros-089-1.webp` | 89 |
+| `milagros-089-2` | Doypack tratamiento emergencia capilar x 100 gr | Milagros | Cuidado capilar | — | $12.500 | `milagros-089-2.webp` | 89 |
+| `milagros-090-1` | Tratamiento bio-repolarizador capilar x 100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-090-1.webp` | 90 |
+| `milagros-090-2` | Tratamiento a base de frutas x 100 ml | Milagros | Cuidado capilar | — | $13.500 | `milagros-090-2.webp` | 90 |
 | `milagros-091-1` | Gotas Mágicas Capilares | Milagros | Cuidado capilar | — | $29.500 | `milagros-091-1.webp` | 91 |
 | `milagros-091-2` | Tónico revitalizante capilar milagro herbal (tónico con romero) | Milagros | Cuidado capilar | — | $47.500 | `milagros-091-2.webp` | 91 |
 | `milagros-092-1` | Perfume capilar y corporal | Milagros | Cuidado capilar | — | $32.500 | `milagros-092-1.webp` | 92 |
@@ -191,10 +191,10 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `anyeluz-098-2` | Tratamiento reparación, restauración y brillo - línea profesional | Anyeluz | Cuidado capilar | — | $94.000 | `anyeluz-098-2.webp` | 98 |
 | `anyeluz-099-1` | Tratamiento capilar de crecimiento | Anyeluz | Cuidado capilar | — | $42.500 | `anyeluz-099-1.webp` | 99 |
 | `anyeluz-099-2` | Tratamiento con romero y bioelixir | Anyeluz | Cuidado capilar | — | $40.500 | `anyeluz-099-2.webp` | 99 |
-| `lehit-100-1` | Tratamiento aceite de aguacate x30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-100-1.webp` | 100 |
-| `lehit-100-2` | Tratamiento complejo biológico con queratina x30gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-100-2.webp` | 100 |
-| `lehit-101-1` | Tratamiento cebolla y jengibre x30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-101-1.webp` | 101 |
-| `lehit-101-2` | Tratamiento capullo de gusano de seda x30gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-101-2.webp` | 101 |
+| `lehit-100-1` | Tratamiento aceite de aguacate x 30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-100-1.webp` | 100 |
+| `lehit-100-2` | Tratamiento complejo biológico con queratina x 30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-100-2.webp` | 100 |
+| `lehit-101-1` | Tratamiento cebolla y jengibre x 30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-101-1.webp` | 101 |
+| `lehit-101-2` | Tratamiento capullo de gusano de seda x 30 gr | Lehit | Cuidado capilar | — | $4.000 | `lehit-101-2.webp` | 101 |
 | `leche-pal-pelo-102-1` | Shampoo tradicional x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-102-1.webp` | 102 |
 | `leche-pal-pelo-102-2` | Shampoo Protección Plus x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-102-2.webp` | 102 |
 | `leche-pal-pelo-103-1` | Shampoo especializado x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-103-1.webp` | 103 |
@@ -205,11 +205,11 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `leche-pal-pelo-105-2` | Acondicionador Co-wash rizos y afro x 440 ml | Leche pal pelo | Cuidado capilar | — | $39.500 | `leche-pal-pelo-105-2.webp` | 105 |
 | `leche-pal-pelo-106-1` | Mascarilla nutritiva rizos y ondas x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-106-1.webp` | 106 |
 | `leche-pal-pelo-106-2` | Mascarilla hidrosellante x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-106-2.webp` | 106 |
-| `leche-pal-pelo-107-1` | Mascarilla Regenerador Intenso 7 Oleos x 800 ml | Leche pal pelo | Cuidado capilar | — | $50.500 | `leche-pal-pelo-107-1.webp` | 107 |
+| `leche-pal-pelo-107-1` | Mascarilla Regenerador Intenso 7 Óleos x 800 ml | Leche pal pelo | Cuidado capilar | — | $50.500 | `leche-pal-pelo-107-1.webp` | 107 |
 | `leche-pal-pelo-107-2` | Mascarilla WOW x 800 ml | Leche pal pelo | Cuidado capilar | — | $92.000 | `leche-pal-pelo-107-2.webp` | 107 |
-| `leche-pal-pelo-108-1` | Mascarilla Regenerador Intenso 7 Oleos x 40 ml | Leche pal pelo | Cuidado capilar | — | $4.500 | `leche-pal-pelo-108-1.webp` | 108 |
+| `leche-pal-pelo-108-1` | Mascarilla Regenerador Intenso 7 Óleos x 40 ml | Leche pal pelo | Cuidado capilar | — | $4.500 | `leche-pal-pelo-108-1.webp` | 108 |
 | `leche-pal-pelo-108-2` | Mascarilla WOW x 40 ml | Leche pal pelo | Cuidado capilar | — | $8.000 | `leche-pal-pelo-108-2.webp` | 108 |
-| `leche-pal-pelo-109-1` | Termoprotector líquido X 250 ml | Leche pal pelo | Cuidado capilar | — | $28.500 | `leche-pal-pelo-109-1.webp` | 109 |
+| `leche-pal-pelo-109-1` | Termoprotector líquido x 250 ml | Leche pal pelo | Cuidado capilar | — | $28.500 | `leche-pal-pelo-109-1.webp` | 109 |
 | `leche-pal-pelo-109-2` | Termoprotector tradicional x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-109-2.webp` | 109 |
 | `leche-pal-pelo-110-1` | Termoprotector protección plus x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-110-1.webp` | 110 |
 | `leche-pal-pelo-110-2` | Termoprotector rizos y ondas x 440 ml | Leche pal pelo | Cuidado capilar | — | $33.500 | `leche-pal-pelo-110-2.webp` | 110 |
@@ -225,12 +225,12 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `ole-115-2` | Acondicionador hidratación y crecimiento x 500 ml | Olé | Cuidado capilar | — | $35.500 | `ole-115-2.webp` | 115 |
 | `ole-116-1` | Acondicionador hidratación y suavidad x 500 ml | Olé | Cuidado capilar | — | $35.500 | `ole-116-1.webp` | 116 |
 | `ole-116-2` | Acondicionador protección long lasting x 500 ml | Olé | Cuidado capilar | — | $35.500 | `ole-116-2.webp` | 116 |
-| `ole-117-1` | Acondicionador purificante anti-grasa x 500 ml | Olé | Cuidado capilar | — | $35.500 | `ole-117-1.webp` | 117 |
+| `ole-117-1` | Acondicionador purificante antigrasa x 500 ml | Olé | Cuidado capilar | — | $35.500 | `ole-117-1.webp` | 117 |
 | `ole-117-2` | Termoprotector desenredante | Olé | Cuidado capilar | — | $41.500 | `ole-117-2.webp` | 117 |
 | `ole-118-1` | Óleo capilar de uchuva Hidratante de puntas | Olé | Cuidado capilar | — | $32.000 | `ole-118-1.webp` | 118 |
 | `ole-118-2` | Spray antihumedad - antifrizz | Olé | Cuidado capilar | — | $35.500 | `ole-118-2.webp` | 118 |
-| `nude-119-1` | Protector solar Spf30 40 ml | Nude | Cuidado facial | — | $20.000 | `nude-119-1.webp` | 119 |
-| `nude-119-2` | Autobronceador Doypack 200ml | Nude | Cuidado corporal | — | $36.000 | `nude-119-2.webp` | 119 |
+| `nude-119-1` | Protector solar SPF 30 40 ml | Nude | Cuidado facial | — | $20.000 | `nude-119-1.webp` | 119 |
+| `nude-119-2` | Autobronceador Doypack 200 ml | Nude | Cuidado corporal | — | $36.000 | `nude-119-2.webp` | 119 |
 | `johnsons-120-1` | Shampoo baby - Cabello oscuro | Johnson's | Cuidado capilar | — | 200 ml: $19.500 · 400 ml: $27.500 · 750 ml: $35.000 | `johnsons-120-1.webp` | 120 |
 | `johnsons-120-2` | Shampoo baby - Cabello claro | Johnson's | Cuidado capilar | — | 100 ml: $13.000 · 200 ml: $19.500 · 400 ml: $27.500 · 750 ml: $35.000 | `johnsons-120-2.webp` | 120 |
 | `johnsons-121-1` | Shampoo - Fuerza y vitamina | Johnson's | Cuidado capilar | — | 200 ml: $19.500 · 400 ml: $27.500 · 750 ml: $35.000 | `johnsons-121-1.webp` | 121 |
@@ -240,17 +240,17 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `johnsons-123-1` | Crema líquida baby | Johnson's | Cuidado corporal | — | 100 ml: $12.500 · 200 ml: $20.500 · 400 ml: $33.000 · 800 ml: $45.000 | `johnsons-123-1.webp` | 123 |
 | `johnsons-123-2` | Crema líquida - Avena | Johnson's | Cuidado corporal | — | 200 ml: $20.500 · 400 ml: $33.000 | `johnsons-123-2.webp` | 123 |
 | `nivea-124-1` | Crema hidratante | Nivea | Cuidado corporal | — | 30 gr: $16.500 · 60 gr: $25.500 · 150 gr: $34.000 | `nivea-124-1.webp` | 124 |
-| `nivea-124-2` | Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 Ml | Nivea | Cuidado corporal | — | $64.000 | `nivea-124-2.webp` | 124 |
-| `nivea-125-1` | Crema Nivea Corporal Reafirmante Q10 Creatina x 400 ml | Nivea | Cuidado corporal | — | $42.500 | `nivea-125-1.webp` | 125 |
+| `nivea-124-2` | Crema corporal Nivea reafirmante Q10 + vitamina C x 1000 ml | Nivea | Cuidado corporal | — | $64.000 | `nivea-124-2.webp` | 124 |
+| `nivea-125-1` | Crema corporal Nivea reafirmante Q10 Creatina x 400 ml | Nivea | Cuidado corporal | — | $42.500 | `nivea-125-1.webp` | 125 |
 | `nivea-125-2` | Crema corporal Nivea milk nutritiva - Piel Seca x 400 ml | Nivea | Cuidado corporal | — | $35.000 | `nivea-125-2.webp` | 125 |
-| `nivea-126-1` | Desodorante aclarado natural Classic Touch x 50ml | Nivea | Cuidado corporal | — | $13.000 | `nivea-126-1.webp` | 126 |
+| `nivea-126-1` | Desodorante aclarado natural Classic Touch x 50 ml | Nivea | Cuidado corporal | — | $13.000 | `nivea-126-1.webp` | 126 |
 | `nivea-126-2` | Desodorante tono natural mujer satín spray x 150 ml | Nivea | Cuidado corporal | — | $24.500 | `nivea-126-2.webp` | 126 |
-| `nivea-127-1` | Desodorante men Invisible Black & White x 50ml | Nivea | Cuidado corporal | — | $15.000 | `nivea-127-1.webp` | 127 |
-| `nivea-127-2` | Desodorante dama Invisible Black & White x 50ml | Nivea | Cuidado corporal | — | $15.000 | `nivea-127-2.webp` | 127 |
+| `nivea-127-1` | Desodorante men Invisible Black & White x 50 ml | Nivea | Cuidado corporal | — | $15.000 | `nivea-127-1.webp` | 127 |
+| `nivea-127-2` | Desodorante dama Invisible Black & White x 50 ml | Nivea | Cuidado corporal | — | $15.000 | `nivea-127-2.webp` | 127 |
 | `nivea-128-1` | Lip care - 24 horas de humectación | Nivea | Labios | — | $20.000 | `nivea-128-1.webp` | 128 |
 | `chap-stick-129-1` | Protector labial | Chap Stick | Labios | — | $15.500 | `chap-stick-129-1.webp` | 129 |
 | `fantiluna-130-1` | Mantequilla corporal x 220 ml | Fantiluna | Cuidado corporal | — | $24.000 | `fantiluna-130-1.webp` | 130 |
-| `fantiluna-130-2` | Exfoliante corporal x 220ml | Fantiluna | Cuidado corporal | — | $23.000 | `fantiluna-130-2.webp` | 130 |
+| `fantiluna-130-2` | Exfoliante corporal x 220 ml | Fantiluna | Cuidado corporal | — | $23.000 | `fantiluna-130-2.webp` | 130 |
 | `fantiluna-131-1` | Splash corporal x 250 ml | Fantiluna | Cuidado corporal | — | $24.000 | `fantiluna-131-1.webp` | 131 |
 | `fantiluna-131-2` | Splash corporal x 105 ml | Fantiluna | Cuidado corporal | — | $15.500 | `fantiluna-131-2.webp` | 131 |
 | `fantiluna-132-1` | Iluminador corporal x 160 ml | Fantiluna | Cuidado corporal | — | $24.000 | `fantiluna-132-1.webp` | 132 |

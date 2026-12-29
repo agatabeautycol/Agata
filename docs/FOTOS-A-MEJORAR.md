@@ -154,7 +154,7 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 | `bioaqua-074-2` | Tónico de centella asiática | 74 | 207 px | Media | — |
 | `bioaqua-075-1` | Tónico de arroz | 75 | 267 px | Media | — |
 | `bioaqua-075-2` | Tónico de ácido hialurónico | 75 | 258 px | Media | — |
-| `bioaqua-076-2` | Serum de centella asiática | 76 | 199 px | Media | — |
+| `bioaqua-076-2` | Sérum de centella asiática | 76 | 199 px | Media | — |
 | `bioaqua-079-2` | Crema hidratante con centella asiática | 79 | 234 px | Media | — |
 | `bioaqua-080-2` | Crema hidratante con ácido hialurónico | 80 | 220 px | Media | — |
 
@@ -162,7 +162,7 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
-| `garnier-082-1` | Agua micelar pure active x 400 ml | 82 | 252 px | Media | — |
+| `garnier-082-1` | Agua micelar Pure Active x 400 ml | 82 | 252 px | Media | — |
 | `garnier-082-2` | Agua micelar con vitamina C x 400 ml | 82 | 312 px | Media | — |
 
 ### Milagros
@@ -170,7 +170,7 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
 | `milagros-092-1` | Perfume capilar y corporal | 92 | 273 px | Alta | sí |
-| `milagros-088-2` | Doypack tratamiento capilar a base de frutas x100 ml | 88 | 276 px | Media | — |
+| `milagros-088-2` | Doypack tratamiento capilar a base de frutas x 100 ml | 88 | 276 px | Media | — |
 
 ### Anyeluz
 
@@ -182,14 +182,14 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
-| `lehit-100-1` | Tratamiento aceite de aguacate x30 gr | 100 | 273 px | Media | — |
-| `lehit-101-1` | Tratamiento cebolla y jengibre x30 gr | 101 | 276 px | Media | — |
+| `lehit-100-1` | Tratamiento aceite de aguacate x 30 gr | 100 | 273 px | Media | — |
+| `lehit-101-1` | Tratamiento cebolla y jengibre x 30 gr | 101 | 276 px | Media | — |
 
 ### Leche pal pelo
 
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
-| `leche-pal-pelo-108-1` | Mascarilla Regenerador Intenso 7 Oleos x 40 ml | 108 | 288 px | Media | — |
+| `leche-pal-pelo-108-1` | Mascarilla Regenerador Intenso 7 Óleos x 40 ml | 108 | 288 px | Media | — |
 | `leche-pal-pelo-108-2` | Mascarilla WOW x 40 ml | 108 | 360 px | Media | — |
 | `leche-pal-pelo-112-1` | Tratamiento capilar reconstructor instantáneo x 30 ml | 112 | 261 px | Media | — |
 | `leche-pal-pelo-112-2` | Termoprotector tradicional x 30 ml | 112 | 220 px | Media | — |
@@ -215,11 +215,11 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
-| `nivea-125-1` | Crema Nivea Corporal Reafirmante Q10 Creatina x 400 ml | 125 | 283 px | Alta | — |
+| `nivea-125-1` | Crema corporal Nivea reafirmante Q10 Creatina x 400 ml | 125 | 283 px | Alta | — |
 | `nivea-124-1` | Crema hidratante | 124 | 306 px | Media | — |
-| `nivea-126-1` | Desodorante aclarado natural Classic Touch x 50ml | 126 | 264 px | Media | — |
+| `nivea-126-1` | Desodorante aclarado natural Classic Touch x 50 ml | 126 | 264 px | Media | — |
 | `nivea-126-2` | Desodorante tono natural mujer satín spray x 150 ml | 126 | 306 px | Media | — |
-| `nivea-127-2` | Desodorante dama Invisible Black & White x 50ml | 127 | 327 px | Media | — |
+| `nivea-127-2` | Desodorante dama Invisible Black & White x 50 ml | 127 | 327 px | Media | — |
 | `nivea-128-1` | Lip care - 24 horas de humectación | 128 | 345 px | Media | sí |
 
 ### Chap Stick
@@ -233,7 +233,7 @@ De los 249 productos, **167 ya tienen foto en alta resolución** (página oficia
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
 | `fantiluna-130-1` | Mantequilla corporal x 220 ml | 130 | 345 px | Media | sí |
-| `fantiluna-130-2` | Exfoliante corporal x 220ml | 130 | 267 px | Media | sí |
+| `fantiluna-130-2` | Exfoliante corporal x 220 ml | 130 | 267 px | Media | sí |
 | `fantiluna-131-2` | Splash corporal x 105 ml | 131 | 375 px | Media | sí |
 | `fantiluna-132-1` | Iluminador corporal x 160 ml | 132 | 300 px | Media | sí |
 | `fantiluna-132-2` | Crema corporal | 132 | 276 px | Media | sí |

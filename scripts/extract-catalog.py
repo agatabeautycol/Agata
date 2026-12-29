@@ -79,6 +79,34 @@ TEXT_FIXES = {
     'liquida': 'líquida',          # Johnson's, p. 123
 }
 
+# Ortografía y estilo aprobados por Ágata Beauty (diciembre 2026): tildes, mayúsculas, prefijos y
+# medidas con espacio ("x 450 ml", "30 ml"). Solo cambian en la web; el diseño de Canva queda igual.
+STYLE_FIXES = [
+    (r'\bSerum (de|pure skin)\b', r'Sérum \1'),   # Bioaqua; "Serum Tinted" y "Serum Flyshy Blushy" son nombres comerciales
+    (r'\b7 Oleos\b', '7 Óleos'),
+    (r'\bBrocha duo\b', 'Brocha dúo'),
+    (r'\bHidratante de Labios\b', 'Hidratante de labios'),
+    (r'\bRubor Compacto Velvet\b', 'Rubor compacto Velvet'),
+    (r'\bTónico de Rosas\b', 'Tónico de rosas'),
+    (r'\bojos Aloe Vera\b', 'ojos aloe vera'),
+    (r'\bTratamiento Emergencia Capilar\b', 'Tratamiento emergencia capilar'),
+    (r'\bCrema Nivea Corporal Reafirmante\b', 'Crema corporal Nivea reafirmante'),
+    (r'\bPestañina red passion\b', 'Pestañina Red Passion'),
+    (r'\bPestañina maxivolumen\b', 'Pestañina Maxivolumen'),
+    (r'\bAgua micelar pure active\b', 'Agua micelar Pure Active'),
+    (r'\bBeauty Blender Xl\b', 'Beauty Blender XL'),
+    (r'\bNecesidad: arrugas\b', 'Necesidad: Arrugas'),
+    (r'\b[xX] ?(\d+) ?(ml|Ml|ML|gr|pcs)\b', lambda m: f'x {m.group(1)} {m.group(2).lower()}'),
+    (r'(?<![\w.])(\d+)(ml|gr)\b', r'\1 \2'),
+    (r'\bx 8 Unidades\b', 'x 8 unidades'),
+    (r'\bSpf30\b', 'SPF 30'),
+    (r'\bPolvo suelto- ', 'Polvo suelto - '),
+    (r'✨(?=\S)', '✨ '),
+    (r'\banti - edad\b', 'antiedad'),
+    (r'\banti-grasa\b', 'antigrasa'),
+    (r'\bbio - repolarizador\b', 'bio-repolarizador'),
+]
+
 # Nombres de marca corregidos a pedido de Ágata Beauty (el título de la página se escribe distinto en Canva).
 # En Canva el título está en mayúsculas y en las pp. 121-123 el apóstrofo es otra letra ("JOHNSON´S"),
 # por eso el primer texto del título llega como "JOHNSON".
@@ -112,8 +140,8 @@ CATEGORY_BY_PRODUCT = {
     'Majikal|Shiny Lip Oil': 'Labios',
     'Schwarzkopf|Gel fijador Glued Got2b amarillo': 'Cuidado capilar',
     'Schwarzkopf|Gel para cejas Got2b amarillo': 'Ojos y cejas',
-    'Nude|Protector solar Spf30 40 ml': 'Cuidado facial',   # confirmado por Ágata Beauty
-    'Nude|Autobronceador Doypack 200ml': 'Cuidado corporal',
+    'Nude|Protector solar SPF 30 40 ml': 'Cuidado facial',   # confirmado por Ágata Beauty
+    'Nude|Autobronceador Doypack 200 ml': 'Cuidado corporal',
 }
 # Marcas cuyas páginas no tienen sección y cuyos productos son todos del mismo tipo.
 CATEGORY_BY_BRAND = {
@@ -136,6 +164,8 @@ PHOTO_PENDING = set()   # "Contorno en barra Bloom define" (p. 14) ya tiene su f
 def fix_text(text):
     for wrong, right in TEXT_FIXES.items():
         text = re.sub(rf'(?<!\w){re.escape(wrong)}(?!\w)', right, text)
+    for wrong, right in STYLE_FIXES:
+        text = re.sub(wrong, right, text)
     return text
 
 
@@ -419,7 +449,7 @@ def main():
                 product['price'] = valid[0]['price']
             elif valid:
                 product['price'] = min(p['price'] for p in valid)
-                product['variants'] = [dict(label=p['label'], price=p['price']) for p in valid]
+                product['variants'] = [dict(label=fix_text(p['label']) if p['label'] else p['label'], price=p['price']) for p in valid]
             m = re.search(r'\bx\s?(\d+(?:[.,]\d+)?)\s?(ml|gr|g|Ml)\b', name, re.I)
             if m:
                 product['presentation'] = f"{m.group(1)} {m.group(2).lower()}"
