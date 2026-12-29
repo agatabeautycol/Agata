@@ -202,6 +202,7 @@ PHOTO_PAGES = {
     "Johnson's|Crema líquida baby": 'https://www.exito.com/crema-hidratante-lquida-johnsons-baby-original-x-798-ml-268227/p#2',
     "Johnson's|Crema líquida - Avena": 'https://www.exito.com/johnsons-baby-crema-hidratante-avena-x-800-ml-190550/p#2',
     'Majikal|Shiny Lip Oil': 'https://www.majikalbeauty.com/products/lip-oil#3',   # foto de 4064 px; la #1 (carrito) se recortaba mal
+    'Majikal|Rubor Magic cheek': 'https://www.majikalbeauty.com/products/colorete-en-forma-de-rosa',
 }
 
 # Productos cuyos tonos están publicados como productos separados: la foto de un tono no representa

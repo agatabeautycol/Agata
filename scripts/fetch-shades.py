@@ -168,7 +168,18 @@ SHADE_PAGES = {
     'Bloomshell|Iluminador líquido Dewy': {
         'store': 'https://bloomshell.co', 'title': r'^dewy bloom iluminador liquido (?P<tono>.+?)\s*\(\d+\)$',
         'source': 'https://bloomshell.co/search?q=dewy+bloom'},
-    'Majikal|Rubor Magic cheek': 'https://www.majikalbeauty.com/products/colorete-en-forma-de-rosa',
+    # Rubor Magic Cheek: foto de cada tono de la tienda, acercada a la rosa para que se vea su forma
+    # (pedido de Ágata Beauty). Lovely, Purple y Happy no tienen foto en la tienda: solo nombre.
+    'Majikal|Rubor Magic cheek': {
+        'items': [
+                  ('Rockstar', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.50_AM.jpg#crop=0.3197,0.5401,0.7000,0.8699'),
+                  ('Princess', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.31.09_AM.jpg#crop=0.3090,0.5400,0.7108,0.8700'),
+                  ('Coral', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.40_AM.jpg#crop=0.2918,0.5400,0.7271,0.8700'),
+                  ('Blushy', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.58_AM.jpg#crop=0.3114,0.5405,0.7083,0.8694'),
+                  ('Lovely', None),
+                  ('Purple', None),
+                  ('Happy', None)],
+        'label': 'Color', 'source': 'https://www.majikalbeauty.com/products/colorete-en-forma-de-rosa'},
     'Majikal|Corrector pure cover': 'https://www.majikalbeauty.com/products/asset-pack-9594011650-example-product-3',
     'Lula|Base líquida': 'https://lulabeauty.co/products/base-liquida-mate',
     'Fantiluna|Perfume capilar': {
@@ -282,7 +293,7 @@ KEEP_BACKGROUND = {
     'Atenea|Rubor cremoso en barra',
     # Muestras de textura recortadas y empaque de Nivea, que el recorte cortaba.
     'Atenea|Iluminador efecto húmedo Sublime', 'Atenea|Lápiz delineador Color pencil', 'Atenea|Rubor compacto 1ST Scene',
-    'Majikal|Shiny Lip Oil',
+    'Majikal|Shiny Lip Oil', 'Majikal|Rubor Magic cheek',
     'Atenea|Pigmento Soft Touch',   # el recorte cortaba las fotos (revisado por Ágata Beauty)
 }
 # Fotos con fondo que deben verse completas dentro del círculo (empaques que llegan al borde de la foto).
@@ -513,6 +524,9 @@ def fixed_items(items, source):
     """Opciones con nombre fijo, cada una con su página de producto (VTEX con /p, datos estructurados) o su foto."""
     found = []
     for name, page in items:
+        if page is None:                                      # tono sin foto: solo el nombre
+            found.append((name, None))
+            continue
         if re.search(r'\.(jpe?g|png|webp)(#crop=[\d.,]+)?$', page, re.I):   # foto directa, con su "#crop=" si lo trae
             found.append((name, page))
             continue
