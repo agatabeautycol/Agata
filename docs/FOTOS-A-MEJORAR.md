@@ -1,13 +1,13 @@
 # Fotos del catálogo que deben mejorar
 
-De los 264 productos, **169 ya tienen foto en alta resolución** (página oficial) y **95 siguen con la foto del PDF de Canva**, que se subió en baja resolución. Este archivo lo genera `scripts/photo-report.py`.
+De los 264 productos, **170 ya tienen foto en alta resolución** (página oficial) y **94 siguen con la foto del PDF de Canva**, que se subió en baja resolución. Este archivo lo genera `scripts/photo-report.py`.
 
 - **Tamaño:** la ficha muestra la foto a 320 px y en celulares necesita unos **640 px** (ideal: 800 px). Las fotos del PDF miden entre 160 y 600 px, a su resolución real (sin ampliar).
 - **Nitidez:** se midió el detalle de cada foto; las borrosas o con "cuadritos" de compresión van primero.
 
 | Prioridad | Qué significa | Fotos |
 | --- | --- | ---: |
-| **Alta** | Borrosa o con compresión visible: se nota aun en las tarjetas | 18 |
+| **Alta** | Borrosa o con compresión visible: se nota aun en las tarjetas | 17 |
 | **Media** | Pequeña (menos de 400 px): se ve suave en la ficha | 76 |
 | **Baja** | Algo más grande o nítida, pero aún por debajo de 640 px | 1 |
 
@@ -23,7 +23,7 @@ De los 264 productos, **169 ya tienen foto en alta resolución** (página oficia
 | Montoc | 5 | 2 | 3 | 0 | montoccosmetictools.com |
 | Bloomshell | 17 | 5 | 12 | 0 | bloomshell.co |
 | Girly | 1 | 1 | 0 | 0 | cocopinkstore.com (revendedor) |
-| Majikal | 3 | 1 | 2 | 0 | majikalbeauty.com |
+| Majikal | 2 | 0 | 2 | 0 | majikalbeauty.com |
 | Atenea | 2 | 1 | 1 | 0 | ateneaprofesional.com |
 | Ruby Rose | 2 | 0 | 2 | 0 | — |
 | Prosa | 3 | 0 | 2 | 1 | — |
@@ -91,7 +91,6 @@ De los 264 productos, **169 ya tienen foto en alta resolución** (página oficia
 
 | ID | Producto | Pág. | Tamaño | Prioridad | Enlace |
 | --- | --- | ---: | ---: | --- | --- |
-| `majikal-031-3` | Shiny Lip Oil | 31 | 201 px | Alta | sí |
 | `majikal-031-1` | Polvos sueltos - 4 tonos | 31 | 319 px | Media | — |
 | `majikal-032-2` | Corrector pure cover | 32 | 358 px | Media | sí |
 
