@@ -610,3 +610,19 @@ Correcciones aplicadas solo a la web (el diseño de Canva queda igual), definida
 - Mayúsculas: Hidratante de labios Lippie Balm, Rubor compacto Velvet Glam, Tónico de rosas, Contorno de ojos aloe vera, Tratamiento emergencia capilar, Crema corporal Nivea reafirmante Q10 Creatina, Pestañina Red Passion, Pestañina Maxivolumen Borgoña, Agua micelar Pure Active, Beauty Blender XL, "Necesidad: Arrugas…".
 - Medidas con espacio y en minúscula: "x 450 ml", "x 30 gr", "x 1000 ml", "x 13 pcs", "220 ml", "5 gr", "30 ml"…; "x 8 unidades"; "SPF 30".
 - Prefijos: antiedad, antigrasa, bio-repolarizador. Espacios: "Polvo suelto - Banana", "✨ Para los ojos".
+
+## Actualización con productos nuevos (diciembre 2026)
+
+Fuente: PDF del diseño "1. Catálogo AGATA Beauty" descargado desde Canva por Ágata Beauty (142 páginas, "PDF estándar"; se guarda en `catalogo-original/catalogo.pdf`, fuera del repositorio).
+
+- **15 productos nuevos** (de 249 a 263; de 27 a 29 marcas):
+  - Bloomshell (p. 13): Rubor líquido Bloom Floral, Iluminador líquido Dewy.
+  - Majikal (p. 32): Rubor Magic cheek, Corrector pure cover (6 gr y 23 gr).
+  - **Ruby Rose** (marca nueva, p. 46): Gel de cejas (Ojos y cejas), Primer Alicia (Preparación y fijación).
+  - **Arrurrú** (marca nueva, pp. 127-129): Shampoo cabello claro, cabello oscuro y suavidad x 750 ml; Shampoo y baño líquido x 750 ml (original o avena); Colonia Original Azul y Rosada (30, 220 y 800 ml).
+  - Fantiluna (p. 136): Perfume capilar (70 y 130 ml). Johnson's (p. 140): Aceite rosado (50 y 100 ml). Lula (p. 141): Base líquida.
+- **Quitado:** Lula Lápiz delineador de ojos (su página ya no está en Canva).
+- **Páginas omitidas:** p. 14 (repite exactamente la p. 12) y p. 142 (foto suelta del aceite Johnson's, sin nombre ni precio).
+- **Ortografía en la web:** marcas "Arrurrú" (en Canva también aparece "Arrurú"), "Johnson's" (Canva: "JHONSON'S"), "Lula" y "Ruby Rose"; "cabello claro/oscuro", "líquido", "x 750 ml".
+- Precios de los productos que ya estaban: sin cambios. Como las páginas nuevas corren la numeración, los códigos de producto (`marca-página-n`) cambiaron; las fotos en alta resolución y las de los tonos se reasignaron por nombre, y `LISTA-FOTOS-ORIGINALES` usa los códigos nuevos.
+- El PDF estándar reduce el anillo de cada foto a ~96 ppp: `is_ring()` ahora lo reconoce también así. Las fotos de producto salen del mismo tamaño que antes.

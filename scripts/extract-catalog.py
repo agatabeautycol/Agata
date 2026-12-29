@@ -41,7 +41,7 @@ HD_DIR = ROOT / 'assets' / 'images' / 'productos-hd'
 FRAME_RATIO = 0.561                # marco de cada tarjeta: rectángulo redondeado (lado corto / lado largo), vertical u horizontal
 DIVIDER_RATIO = 6.5                # línea con estrella bajo el nombre (ancho / alto)
 INFO_PAGES = {1, 2}                # portada y proceso de compra: sin productos, pero se muestran en la vista catálogo
-SKIP_PAGES = {133}                 # contraportada vacía
+SKIP_PAGES = {14, 142}             # p. 14 repite la p. 12; p. 142: foto suelta sin nombre ni precio (contraportada)
 # Las fotos se recortan a su resolución nativa dentro del PDF (sin ampliar ni reducir dos veces).
 DEFAULT_DPI, MAX_DPI = 96, 300     # DEFAULT_DPI solo si en el recuadro no hay ninguna foto
 RING_INNER = 0.92                  # el anillo cobrizo ocupa el 6,4 % exterior del radio (+ margen para su borde suavizado); la web lo dibuja en CSS
@@ -50,14 +50,17 @@ PAGE_WIDTH = 900
 
 # Etiquetas escritas sobre la foto (color #592510). El catálogo no les pone título;
 # este es el rótulo con el que se muestran en la ficha.
-LABEL_TITLES = {10: 'Indicada para', 52: 'Opciones', 92: 'Aromas'}
+LABEL_TITLES = {10: 'Indicada para', 57: 'Opciones', 95: 'Aromas'}
 
 # Datos que no vienen del PDF y se agregan a mano en data/products.json: al regenerar se conservan,
 # buscando el producto por "Marca|Nombre". Tonos: [{name, image, imageSource}] desde la página oficial.
 PRESERVE_FIELDS = ('shades', 'shadesLabel', 'shadesSource', 'shadesSourceLabel')
 
 # Correcciones manuales verificadas contra las páginas renderizadas.
-OVERRIDES = {}
+OVERRIDES = {
+    # p. 128: "Original o avena: $39.000" quedaba pegado al nombre; es la opción del producto, con un solo precio.
+    'arrurru-128-2': {'variants': [{'label': 'Original o avena', 'price': 39000}]},
+}
 
 # Erratas del catálogo original corregidas a pedido de Ágata Beauty (ver docs/AUDITORIA.md).
 # Se aplican a nombres y descripciones; las palabras se comparan completas.
@@ -105,6 +108,15 @@ STYLE_FIXES = [
     (r'\banti - edad\b', 'antiedad'),
     (r'\banti-grasa\b', 'antigrasa'),
     (r'\bbio - repolarizador\b', 'bio-repolarizador'),
+    # Productos nuevos (catálogo de 142 páginas, diciembre 2026)
+    (r'\bArrurú\b', 'Arrurrú'),
+    (r'\bCabello (Claro|Oscuro)\b', lambda m: f'cabello {m.group(1).lower()}'),
+    (r'\bShampoo Y Baño L[ií]quido\b', 'Shampoo y baño líquido'),
+    (r' Original o avena:$', ''),
+    (r'\bShampoo Arrurrú Suavidad\b', 'Shampoo Arrurrú suavidad'),                    # p. 128: la opción va como presentación (OVERRIDES)
+    (r'\biluminador l[ií]quido dewy\b', 'Iluminador líquido Dewy'),
+    (r'\bRubor l[ií]quido Bloom floral\b', 'Rubor líquido Bloom Floral'),
+    (r'\bBase l[ií]quida\b', 'Base líquida'),
 ]
 
 # Nombres de marca corregidos a pedido de Ágata Beauty (el título de la página se escribe distinto en Canva).
@@ -113,6 +125,10 @@ STYLE_FIXES = [
 BRAND_FIXES = {
     'JOHNSON': "Johnson's",
     'JOHNSON’S': "Johnson's",
+    'JHONSON’S': "Johnson's",     # p. 140
+    'ARRURRÚ': 'Arrurrú',
+    'LULA': 'Lula',
+    'Ruby rose': 'Ruby Rose',
 }
 
 # Categorías unificadas (pedido de Ágata Beauty): el catálogo repite secciones con nombres distintos
@@ -138,6 +154,10 @@ CATEGORY_BY_PRODUCT = {
     'Majikal|Polvos sueltos - 4 tonos': 'Rostro',
     'Majikal|Magic Pen': 'Labios',                          # confirmado por Ágata Beauty
     'Majikal|Shiny Lip Oil': 'Labios',
+    'Atenea|Base de maquillaje 1ST Scene': 'Rostro',        # la p. 33 ya no trae la sección
+    'Atenea|Serum Tinted 1ST Scene': 'Rostro',
+    'Ruby Rose|Gel de cejas': 'Ojos y cejas',               # p. 46: sección "Ojos"
+    'Ruby Rose|Primer Alicia': 'Preparación y fijación',    # p. 46: sección "rostro"; los primers van aquí
     'Schwarzkopf|Gel fijador Glued Got2b amarillo': 'Cuidado capilar',
     'Schwarzkopf|Gel para cejas Got2b amarillo': 'Ojos y cejas',
     'Nude|Protector solar SPF 30 40 ml': 'Cuidado facial',   # confirmado por Ágata Beauty
@@ -328,8 +348,14 @@ def is_ring(im):
     """Anillo cobrizo: imagen cuadrada de 150-235 pt que Canva exporta a ~300 ppp (las fotos de producto
     tienen su propia resolución, casi siempre menor)."""
     w, h = _size(im)
-    return (im['width'] == im['height'] and abs(w - h) < 1 and 150 < w < 235
-            and 295 <= im['width'] / w * 72 <= 305)
+    if not (im['width'] == im['height'] and abs(w - h) < 1 and 150 < w < 235):
+        return False
+    # El PDF "estándar" que se descarga desde Canva reduce el anillo (~96 ppp): ahí se reconoce porque
+    # la misma imagen cuadrada se repite en casi todas las páginas.
+    dpi = im['width'] / w * 72
+    # Las páginas de tres productos tienen anillos más pequeños que no se repiten tanto: allí el PDF
+    # estándar los deja a 96 ppp exactos.
+    return 295 <= dpi <= 305 or 93 <= dpi <= 99 or (im['width'], im['height']) in (_DECOR or set())
 
 
 def decor_sizes(doc):
@@ -387,6 +413,7 @@ def save_page(page, pno, brand, page_ids, pages):
 
 def main():
     doc = pymupdf.open(PDF)
+    decor_sizes(doc)   # antes de buscar anillos: is_ring() usa los tamaños de la decoración
     products, pages = [], []
     previous = {}
     if OUT_DATA.exists():
