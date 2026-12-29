@@ -61,7 +61,18 @@ SHADE_PAGES = {
     'Ani-k|Rubor en polvo Bonita': 'https://anikmakeup.com/products/rubor-bonita',
     'Ani-k|Lip Gloss': 'https://anikmakeup.com/products/gloss-bonita',
     'Majikal|Magic Pen': 'https://www.majikalbeauty.com/products/magic-pen',
-    'Majikal|Shiny Lip Oil': 'https://www.majikalbeauty.com/products/lip-oil',
+    # Shiny Lip Oil: la tienda usa la misma foto para todos los tonos; cada tono se recorta de la muestra
+    # que le señala la flecha con su nombre en el diagrama de la tienda.
+    'Majikal|Shiny Lip Oil': {
+        'items': [
+                  ('Peachy Baby', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.7220,0.4560,0.8159,0.5346'),
+                  ('Toffee', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.4492,0.4560,0.5432,0.5346'),
+                  ('Minty', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.6386,0.4560,0.7326,0.5346'),
+                  ('Goddess', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.1462,0.4560,0.2402,0.5346'),
+                  ('Coconut', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.5515,0.4560,0.6455,0.5346'),
+                  ('Berrys', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.2485,0.4560,0.3424,0.5346'),
+                  ('Bombón', 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.3621,0.4560,0.4561,0.5346')],
+        'label': 'Color', 'source': 'https://www.majikalbeauty.com/products/lip-oil'},
     'Atenea|Base de maquillaje 1ST Scene': 'https://ateneaprofesional.com/products/mini-base-liquida-1st-scene',
     # Rubor compacto: la tienda no asigna foto a cada tono; se recortan de la foto que los rotula
     # (de izquierda a derecha: Salmon, Peach Melba, Dusty Rose, Pink Pearl).
@@ -271,6 +282,7 @@ KEEP_BACKGROUND = {
     'Atenea|Rubor cremoso en barra',
     # Muestras de textura recortadas y empaque de Nivea, que el recorte cortaba.
     'Atenea|Iluminador efecto húmedo Sublime', 'Atenea|Lápiz delineador Color pencil', 'Atenea|Rubor compacto 1ST Scene',
+    'Majikal|Shiny Lip Oil',
     'Atenea|Pigmento Soft Touch',   # el recorte cortaba las fotos (revisado por Ágata Beauty)
 }
 # Fotos con fondo que deben verse completas dentro del círculo (empaques que llegan al borde de la foto).
