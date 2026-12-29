@@ -601,3 +601,28 @@ Ajustes de nombres autorizados: Base Glow Filter sin el sufijo "Glow Filter" (la
 2. **Indicativo del WhatsApp.** El catálogo muestra 3135496268; el enlace usa **+57** (Colombia), deducido del número y de los precios en pesos.
 3. **Referencias.** El proceso de compra dice "Guarda las referencias de los productos", pero el catálogo no tiene códigos. El mensaje de WhatsApp envía el nombre y la marca.
 4. **Ofertas.** No hay en el catálogo 2026; el menú aparece solo cuando un producto tiene `offer`.
+
+## Ortografía (aprobada por Ágata Beauty, diciembre 2026)
+
+Correcciones aplicadas solo a la web (el diseño de Canva queda igual), definidas en `STYLE_FIXES` de `scripts/extract-catalog.py` para que se mantengan al regenerar:
+
+- Tildes: Sérum (los 5 de Bioaqua; *Serum Tinted* y *Serum Flyshy Blushy* son nombres comerciales), 7 Óleos, Brocha dúo.
+- Mayúsculas: Hidratante de labios Lippie Balm, Rubor compacto Velvet Glam, Tónico de rosas, Contorno de ojos aloe vera, Tratamiento emergencia capilar, Crema corporal Nivea reafirmante Q10 Creatina, Pestañina Red Passion, Pestañina Maxivolumen Borgoña, Agua micelar Pure Active, Beauty Blender XL, "Necesidad: Arrugas…".
+- Medidas con espacio y en minúscula: "x 450 ml", "x 30 gr", "x 1000 ml", "x 13 pcs", "220 ml", "5 gr", "30 ml"…; "x 8 unidades"; "SPF 30".
+- Prefijos: antiedad, antigrasa, bio-repolarizador. Espacios: "Polvo suelto - Banana", "✨ Para los ojos".
+
+## Actualización con productos nuevos (diciembre 2026)
+
+Fuente: PDF del diseño "1. Catálogo AGATA Beauty" descargado desde Canva por Ágata Beauty (142 páginas, "PDF estándar"; se guarda en `catalogo-original/catalogo.pdf`, fuera del repositorio).
+
+- **15 productos nuevos** (de 249 a 264 con el lápiz de Lula; de 27 a 29 marcas):
+  - Bloomshell (p. 13): Rubor líquido Bloom Floral, Iluminador líquido Dewy.
+  - Majikal (p. 32): Rubor Magic cheek, Corrector pure cover (6 gr y 23 gr).
+  - **Ruby Rose** (marca nueva, p. 46): Gel de cejas (Ojos y cejas), Primer Alicia (Preparación y fijación).
+  - **Arrurrú** (marca nueva, pp. 127-129): Shampoo cabello claro, cabello oscuro y suavidad x 750 ml; Shampoo y baño líquido x 750 ml (original o avena); Colonia Original Azul y Rosada (30, 220 y 800 ml).
+  - Fantiluna (p. 136): Perfume capilar (70 y 130 ml). Johnson's (p. 140): Aceite rosado (50 y 100 ml). Lula (p. 141): Base líquida.
+- **Se mantiene sin página:** Lula Lápiz delineador de ojos. Su página se quitó de Canva, pero Ágata Beauty pidió seguir mostrándolo: se conserva con su foto, tonos y precio ($10.000), sin enlace al catálogo original (`KEEP_WITHOUT_PAGE` en `scripts/extract-catalog.py`).
+- **Páginas omitidas:** p. 14 (repite exactamente la p. 12) y p. 142 (foto suelta del aceite Johnson's, sin nombre ni precio).
+- **Ortografía en la web:** marcas "Arrurrú" (en Canva también aparece "Arrurú"), "Johnson's" (Canva: "JHONSON'S"), "Lula" y "Ruby Rose"; "cabello claro/oscuro", "líquido", "x 750 ml".
+- Precios de los productos que ya estaban: sin cambios. Como las páginas nuevas corren la numeración, los códigos de producto (`marca-página-n`) cambiaron; las fotos en alta resolución y las de los tonos se reasignaron por nombre, y `LISTA-FOTOS-ORIGINALES` usa los códigos nuevos.
+- El PDF estándar reduce el anillo de cada foto a ~96 ppp: `is_ring()` ahora lo reconoce también así. Las fotos de producto salen del mismo tamaño que antes.

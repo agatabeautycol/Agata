@@ -101,7 +101,7 @@ si algo no está claro antes de decidir por tu cuenta.
 - Trabaja y sube cambios SOLO a esa rama. No crees otras ramas, no cambies su nombre ni el del repositorio,
   no reescribas el historial (nada de force-push) y no abras pull requests.
 - Lee primero: README.md, docs/AUDITORIA.md, docs/PRODUCTOS.md, data/products.json y scripts/extract-catalog.py.
-- data/products.json es la única fuente de datos (249 productos, 27 marcas). Cada producto tiene un `id`
+- data/products.json es la única fuente de datos (264 productos, 29 marcas). Cada producto tiene un `id`
   (p. ej. `montoc-003-1` = marca, página y posición) que NO debes cambiar a mano.
 - Las fotos actuales están en assets/images/productos/{id}.webp: son recortes circulares del PDF de Canva,
   de baja resolución (~200–400 px). El anillo cobrizo alrededor de la foto lo dibuja el CSS
@@ -152,7 +152,7 @@ C. Enlaces de páginas de marcas/tiendas que pegue al final de este mensaje. Si 
    dentro del círculo sin cortar el producto, que no haya scroll horizontal y que la búsqueda, los filtros
    de categoría y marca, la agrupación y el detalle sigan funcionando.
 2. Muéstrame capturas de antes y después de al menos 6 productos de marcas distintas.
-3. Comprueba que data/products.json sigue siendo JSON válido y que los 249 productos siguen ahí.
+3. Comprueba que data/products.json sigue siendo JSON válido y que los 264 productos siguen ahí.
 
 ## Subir los cambios (git)
 1. Haz commits pequeños y claros en español (por ejemplo, uno por marca), solo en la rama

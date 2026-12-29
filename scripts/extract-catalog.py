@@ -41,7 +41,7 @@ HD_DIR = ROOT / 'assets' / 'images' / 'productos-hd'
 FRAME_RATIO = 0.561                # marco de cada tarjeta: rectángulo redondeado (lado corto / lado largo), vertical u horizontal
 DIVIDER_RATIO = 6.5                # línea con estrella bajo el nombre (ancho / alto)
 INFO_PAGES = {1, 2}                # portada y proceso de compra: sin productos, pero se muestran en la vista catálogo
-SKIP_PAGES = {133}                 # contraportada vacía
+SKIP_PAGES = {14, 142}             # p. 14 repite la p. 12; p. 142: foto suelta sin nombre ni precio (contraportada)
 # Las fotos se recortan a su resolución nativa dentro del PDF (sin ampliar ni reducir dos veces).
 DEFAULT_DPI, MAX_DPI = 96, 300     # DEFAULT_DPI solo si en el recuadro no hay ninguna foto
 RING_INNER = 0.92                  # el anillo cobrizo ocupa el 6,4 % exterior del radio (+ margen para su borde suavizado); la web lo dibuja en CSS
@@ -50,14 +50,21 @@ PAGE_WIDTH = 900
 
 # Etiquetas escritas sobre la foto (color #592510). El catálogo no les pone título;
 # este es el rótulo con el que se muestran en la ficha.
-LABEL_TITLES = {10: 'Indicada para', 52: 'Opciones', 92: 'Aromas'}
+LABEL_TITLES = {10: 'Indicada para', 57: 'Opciones', 95: 'Aromas'}
 
 # Datos que no vienen del PDF y se agregan a mano en data/products.json: al regenerar se conservan,
 # buscando el producto por "Marca|Nombre". Tonos: [{name, image, imageSource}] desde la página oficial.
 PRESERVE_FIELDS = ('shades', 'shadesLabel', 'shadesSource', 'shadesSourceLabel')
 
 # Correcciones manuales verificadas contra las páginas renderizadas.
-OVERRIDES = {}
+# Productos que ya no están en el PDF de Canva pero Ágata Beauty quiere seguir mostrando: se copian del
+# data/products.json anterior (con su foto y tonos), sin número de página.
+KEEP_WITHOUT_PAGE = {'Lula|Lápiz delineador de ojos'}   # su página se quitó de Canva en diciembre 2026
+
+OVERRIDES = {
+    # p. 128: "Original o avena: $39.000" quedaba pegado al nombre; es la opción del producto, con un solo precio.
+    'arrurru-128-2': {'variants': [{'label': 'Original o avena', 'price': 39000}]},
+}
 
 # Erratas del catálogo original corregidas a pedido de Ágata Beauty (ver docs/AUDITORIA.md).
 # Se aplican a nombres y descripciones; las palabras se comparan completas.
@@ -79,12 +86,53 @@ TEXT_FIXES = {
     'liquida': 'líquida',          # Johnson's, p. 123
 }
 
+# Ortografía y estilo aprobados por Ágata Beauty (diciembre 2026): tildes, mayúsculas, prefijos y
+# medidas con espacio ("x 450 ml", "30 ml"). Solo cambian en la web; el diseño de Canva queda igual.
+STYLE_FIXES = [
+    (r'\bSerum (de|pure skin)\b', r'Sérum \1'),   # Bioaqua; "Serum Tinted" y "Serum Flyshy Blushy" son nombres comerciales
+    (r'\b7 Oleos\b', '7 Óleos'),
+    (r'\bBrocha duo\b', 'Brocha dúo'),
+    (r'\bHidratante de Labios\b', 'Hidratante de labios'),
+    (r'\bRubor Compacto Velvet\b', 'Rubor compacto Velvet'),
+    (r'\bTónico de Rosas\b', 'Tónico de rosas'),
+    (r'\bojos Aloe Vera\b', 'ojos aloe vera'),
+    (r'\bTratamiento Emergencia Capilar\b', 'Tratamiento emergencia capilar'),
+    (r'\bCrema Nivea Corporal Reafirmante\b', 'Crema corporal Nivea reafirmante'),
+    (r'\bPestañina red passion\b', 'Pestañina Red Passion'),
+    (r'\bPestañina maxivolumen\b', 'Pestañina Maxivolumen'),
+    (r'\bAgua micelar pure active\b', 'Agua micelar Pure Active'),
+    (r'\bBeauty Blender Xl\b', 'Beauty Blender XL'),
+    (r'\bNecesidad: arrugas\b', 'Necesidad: Arrugas'),
+    (r'\b[xX] ?(\d+) ?(ml|Ml|ML|gr|pcs)\b', lambda m: f'x {m.group(1)} {m.group(2).lower()}'),
+    (r'(?<![\w.])(\d+)(ml|gr)\b', r'\1 \2'),
+    (r'\bx 8 Unidades\b', 'x 8 unidades'),
+    (r'\bSpf30\b', 'SPF 30'),
+    (r'\bPolvo suelto- ', 'Polvo suelto - '),
+    (r'✨(?=\S)', '✨ '),
+    (r'\banti - edad\b', 'antiedad'),
+    (r'\banti-grasa\b', 'antigrasa'),
+    (r'\bbio - repolarizador\b', 'bio-repolarizador'),
+    # Productos nuevos (catálogo de 142 páginas, diciembre 2026)
+    (r'\bArrurú\b', 'Arrurrú'),
+    (r'\bCabello (Claro|Oscuro)\b', lambda m: f'cabello {m.group(1).lower()}'),
+    (r'\bShampoo Y Baño L[ií]quido\b', 'Shampoo y baño líquido'),
+    (r' Original o avena:$', ''),
+    (r'\bShampoo Arrurrú Suavidad\b', 'Shampoo Arrurrú suavidad'),                    # p. 128: la opción va como presentación (OVERRIDES)
+    (r'\biluminador l[ií]quido dewy\b', 'Iluminador líquido Dewy'),
+    (r'\bRubor l[ií]quido Bloom floral\b', 'Rubor líquido Bloom Floral'),
+    (r'\bBase l[ií]quida\b', 'Base líquida'),
+]
+
 # Nombres de marca corregidos a pedido de Ágata Beauty (el título de la página se escribe distinto en Canva).
 # En Canva el título está en mayúsculas y en las pp. 121-123 el apóstrofo es otra letra ("JOHNSON´S"),
 # por eso el primer texto del título llega como "JOHNSON".
 BRAND_FIXES = {
     'JOHNSON': "Johnson's",
     'JOHNSON’S': "Johnson's",
+    'JHONSON’S': "Johnson's",     # p. 140
+    'ARRURRÚ': 'Arrurrú',
+    'LULA': 'Lula',
+    'Ruby rose': 'Ruby Rose',
 }
 
 # Categorías unificadas (pedido de Ágata Beauty): el catálogo repite secciones con nombres distintos
@@ -110,10 +158,14 @@ CATEGORY_BY_PRODUCT = {
     'Majikal|Polvos sueltos - 4 tonos': 'Rostro',
     'Majikal|Magic Pen': 'Labios',                          # confirmado por Ágata Beauty
     'Majikal|Shiny Lip Oil': 'Labios',
+    'Atenea|Base de maquillaje 1ST Scene': 'Rostro',        # la p. 33 ya no trae la sección
+    'Atenea|Serum Tinted 1ST Scene': 'Rostro',
+    'Ruby Rose|Gel de cejas': 'Ojos y cejas',               # p. 46: sección "Ojos"
+    'Ruby Rose|Primer Alicia': 'Preparación y fijación',    # p. 46: sección "rostro"; los primers van aquí
     'Schwarzkopf|Gel fijador Glued Got2b amarillo': 'Cuidado capilar',
     'Schwarzkopf|Gel para cejas Got2b amarillo': 'Ojos y cejas',
-    'Nude|Protector solar Spf30 40 ml': 'Cuidado facial',   # confirmado por Ágata Beauty
-    'Nude|Autobronceador Doypack 200ml': 'Cuidado corporal',
+    'Nude|Protector solar SPF 30 40 ml': 'Cuidado facial',   # confirmado por Ágata Beauty
+    'Nude|Autobronceador Doypack 200 ml': 'Cuidado corporal',
 }
 # Marcas cuyas páginas no tienen sección y cuyos productos son todos del mismo tipo.
 CATEGORY_BY_BRAND = {
@@ -136,6 +188,8 @@ PHOTO_PENDING = set()   # "Contorno en barra Bloom define" (p. 14) ya tiene su f
 def fix_text(text):
     for wrong, right in TEXT_FIXES.items():
         text = re.sub(rf'(?<!\w){re.escape(wrong)}(?!\w)', right, text)
+    for wrong, right in STYLE_FIXES:
+        text = re.sub(wrong, right, text)
     return text
 
 
@@ -298,8 +352,14 @@ def is_ring(im):
     """Anillo cobrizo: imagen cuadrada de 150-235 pt que Canva exporta a ~300 ppp (las fotos de producto
     tienen su propia resolución, casi siempre menor)."""
     w, h = _size(im)
-    return (im['width'] == im['height'] and abs(w - h) < 1 and 150 < w < 235
-            and 295 <= im['width'] / w * 72 <= 305)
+    if not (im['width'] == im['height'] and abs(w - h) < 1 and 150 < w < 235):
+        return False
+    # El PDF "estándar" que se descarga desde Canva reduce el anillo (~96 ppp): ahí se reconoce porque
+    # la misma imagen cuadrada se repite en casi todas las páginas.
+    dpi = im['width'] / w * 72
+    # Las páginas de tres productos tienen anillos más pequeños que no se repiten tanto: allí el PDF
+    # estándar los deja a 96 ppp exactos.
+    return 295 <= dpi <= 305 or 93 <= dpi <= 99 or (im['width'], im['height']) in (_DECOR or set())
 
 
 def decor_sizes(doc):
@@ -357,6 +417,7 @@ def save_page(page, pno, brand, page_ids, pages):
 
 def main():
     doc = pymupdf.open(PDF)
+    decor_sizes(doc)   # antes de buscar anillos: is_ring() usa los tamaños de la decoración
     products, pages = [], []
     previous = {}
     if OUT_DATA.exists():
@@ -419,7 +480,7 @@ def main():
                 product['price'] = valid[0]['price']
             elif valid:
                 product['price'] = min(p['price'] for p in valid)
-                product['variants'] = [dict(label=p['label'], price=p['price']) for p in valid]
+                product['variants'] = [dict(label=fix_text(p['label']) if p['label'] else p['label'], price=p['price']) for p in valid]
             m = re.search(r'\bx\s?(\d+(?:[.,]\d+)?)\s?(ml|gr|g|Ml)\b', name, re.I)
             if m:
                 product['presentation'] = f"{m.group(1)} {m.group(2).lower()}"
@@ -474,6 +535,16 @@ def main():
         save_page(page, pno, brand, page_ids, pages)
         print(f'p{pno:3d} {brand!s:16} {section!s:18} {len(page_ids)} producto(s)')
 
+    found = {f"{p['brand']}|{p['name']}" for p in products}
+    for key in sorted(KEEP_WITHOUT_PAGE - found):
+        if key not in previous:
+            print(f'!! {key}: no está en el PDF ni en el data/products.json anterior')
+            continue
+        kept = {k: v for k, v in previous[key].items() if k not in ('page', 'gallery')}   # la página ya no existe
+        at = next((i for i, p in enumerate(products) if p['brand'] == kept['brand']), len(products))
+        products.insert(at, kept)
+        print(f'++ {key}: se mantiene sin página del catálogo')
+
     data = json.loads(OUT_DATA.read_text()) if OUT_DATA.exists() else {}
     data['pages'] = pages
     data['products'] = products
@@ -494,7 +565,7 @@ def write_products_md(products):
             else money(p['price']) if 'price' in p else '[INFORMACIÓN PENDIENTE]'
         image = f"`{Path(p['image']).name}`" if p.get('image') else 'Foto pendiente'
         rows.append(f"| `{p['id']}` | {p['name']} | {p['brand']} | {p.get('category', '[INFORMACIÓN PENDIENTE]')} "
-                    f"| — | {price} | {image} | {p['page']} |")
+                    f"| — | {price} | {image} | {p.get('page', '—')} |")
     OUT_MD.write_text(
         '# Productos del catálogo Ágata Beauty 2026\n\n'
         f'{len(products)} productos extraídos del catálogo de Canva. Este archivo lo genera '

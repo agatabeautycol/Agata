@@ -20,8 +20,8 @@ async function run(viewport, label) {
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.screenshot({ path: `${OUT}/${label}-portada.png` });
   const total = await count();
-  check(`[${label}] carga los 249 productos`, total === 249, `(${total})`);
-  check(`[${label}] contador inicial`, /249 de 249/.test(await resultText()), await resultText());
+  check(`[${label}] carga los 264 productos`, total === 264, `(${total})`);
+  check(`[${label}] contador inicial`, /264 de 264/.test(await resultText()), await resultText());
 
   // Sin scroll horizontal
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
@@ -47,7 +47,7 @@ async function run(viewport, label) {
   await search.fill('xyzinexistente'); await page.waitForTimeout(300);
   check(`[${label}] estado sin resultados visible`, await page.locator('[data-empty]').isVisible());
   await page.locator('[data-clear]').click();
-  check(`[${label}] "Limpiar búsqueda" restaura todo`, (await count()) === 249 && (await search.inputValue()) === '');
+  check(`[${label}] "Limpiar búsqueda" restaura todo`, (await count()) === 264 && (await search.inputValue()) === '');
 
   // Filtros con contadores cruzados
   await page.locator('[data-categories] [data-category="labios"]').click();
@@ -65,11 +65,11 @@ async function run(viewport, label) {
   check(`[${label}] atrás: vuelve a solo categoría`, (await count()) === 16 && page.url().includes('cat=labios'), page.url());
   await page.goBack();
   await page.waitForTimeout(200);
-  check(`[${label}] atrás: sin filtros`, (await count()) === 249);
+  check(`[${label}] atrás: sin filtros`, (await count()) === 264);
 
   // Agrupación
   const groupTitles = async () => page.locator('#catalogo .group-title, #catalogo .product-group > h3, #catalogo .product-group h3.brand-title').allTextContents();
-  check(`[${label}] agrupado por marca por defecto`, (await page.locator('#catalogo .product-group').count()) === 27, `(${await page.locator('#catalogo .product-group').count()} grupos)`);
+  check(`[${label}] agrupado por marca por defecto`, (await page.locator('#catalogo .product-group').count()) === 29, `(${await page.locator('#catalogo .product-group').count()} grupos)`);
   await page.selectOption('[data-group-select]', 'categoria');
   check(`[${label}] agrupar por categoría`, (await page.locator('#catalogo .product-group').count()) === 8, `(${await page.locator('#catalogo .product-group').count()})`);
   await page.selectOption('[data-group-select]', 'no');
@@ -107,11 +107,11 @@ async function run(viewport, label) {
   await page.keyboard.press('Escape');
   await page.waitForTimeout(200);
   check(`[${label}] Esc cierra el detalle`, (await page.locator('dialog[open]').count()) === 0 && !page.url().includes('producto='));
-  await page.locator('#catalogo [data-open="johnsons-120-1"]').click();
+  await page.locator('#catalogo [data-open="johnsons-123-1"]').click();
   await page.locator('dialog[open] [data-close]').click();
   await page.waitForTimeout(200);
   check(`[${label}] "← Volver al catálogo" cierra`, (await page.locator('dialog[open]').count()) === 0);
-  await page.locator('#catalogo [data-open="johnsons-120-1"]').click();
+  await page.locator('#catalogo [data-open="johnsons-123-1"]').click();
   await page.goBack();
   await page.waitForTimeout(200);
   check(`[${label}] atrás del navegador cierra el detalle`, (await page.locator('dialog[open]').count()) === 0);
@@ -134,7 +134,7 @@ async function run(viewport, label) {
   await page.keyboard.press('Escape');
 
   // Enlace directo
-  await page.goto(`${BASE}?producto=anyeluz-093-1`, { waitUntil: 'networkidle' });
+  await page.goto(`${BASE}?producto=anyeluz-096-1`, { waitUntil: 'networkidle' });
   check(`[${label}] enlace directo a producto`, await page.locator('dialog[open]').isVisible());
   await page.goto(`${BASE}?q=shampoo&cat=cuidado-capilar&orden=price-asc`, { waitUntil: 'networkidle' });
   check(`[${label}] enlace con filtros restaura estado`, (await search.inputValue()) === 'shampoo' && (await count()) > 0, `(${await count()})`);
@@ -142,11 +142,11 @@ async function run(viewport, label) {
   // Vista catálogo
   await page.goto(`${BASE}?vista=catalogo`, { waitUntil: 'networkidle' });
   const pages = await page.locator('.catalog-page').count();
-  check(`[${label}] vista catálogo con todas las páginas`, pages === 132, `(${pages})`);
+  check(`[${label}] vista catálogo con todas las páginas`, pages === 140, `(${pages})`);
   await page.locator('[data-page-index] [data-goto-page]').filter({ hasText: 'Anyeluz' }).click();
   await page.waitForTimeout(600);
   await page.screenshot({ path: `${OUT}/${label}-vista-catalogo.png` });
-  const btn = page.locator('#pagina-93 [data-open]').first();
+  const btn = page.locator('#pagina-96 [data-open]').first();
   await btn.click();
   check(`[${label}] botón de página abre producto`, await page.locator('dialog[open]').isVisible());
   await page.keyboard.press('Escape');

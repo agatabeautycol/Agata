@@ -2,7 +2,7 @@
 
 Versión web del **Catálogo 2026 de Ágata Beauty** (*Makeup • Skincare • Selfcare*), diseñado originalmente en Canva. Conserva la identidad del catálogo (fotografías, textos, precios, colores, tipografías del logo, el círculo con anillo cobrizo y los adornos de línea) y permite **buscar, filtrar por marca y categoría y consultar cada producto sin pasar página por página**.
 
-- **249 productos** de **27 marcas**, extraídos del diseño de Canva de 133 páginas.
+- **264 productos** de **29 marcas**, extraídos del diseño de Canva de 142 páginas.
 - Vista productos (búsqueda) y **vista catálogo** (las páginas originales, con índice por marca).
 - Botón **"Comprar / Solicitar producto"** que abre WhatsApp (3135496268) con el nombre del producto, siguiendo el proceso de compra del catálogo.
 
