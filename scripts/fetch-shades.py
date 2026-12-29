@@ -308,7 +308,11 @@ def white_to_alpha(img, tolerance=12):
     return Image.fromarray(out)
 
 # Tonos cuyas fotos de la tienda no muestran el producto (primer plano de textura, ambiente): solo nombres.
-NAMES_ONLY = {'Lula|Base líquida'}   # la tienda solo tiene foto de 1 de los 6 tonos
+NAMES_ONLY = {'Lula|Base líquida'}
+
+# Muestras recortadas que son pequeñas (~125 px): se ven nítidas en el círculo del tono, pero ampliadas se
+# verían borrosas. Sin foto grande, al elegir el tono la foto del producto se queda y solo cambia el texto.
+SWATCH_ONLY = {'Majikal|Shiny Lip Oil'}   # la tienda solo tiene foto de 1 de los 6 tonos
 
 _SESSION = None
 MARGIN = 0.10         # aire mínimo alrededor del producto
@@ -623,6 +627,8 @@ def main():
             continue
         if key in NAMES_ONLY:
             shades = [{'name': s['name']} for s in shades]
+        if key in SWATCH_ONLY:
+            shades = [{k: v for k, v in s.items() if not k.startswith('imageLarge')} for s in shades]
         fixes = {k.lower(): v for k, v in SHADE_NAME_FIXES.get(key, {}).items()}
         product['shades'] = [{**s, 'name': fixes.get(s['name'].lower(), s['name'])} for s in shades]
         product['shadesLabel'] = url.get('label') if isinstance(url, dict) and url.get('label') else option_label(note)

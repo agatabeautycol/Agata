@@ -201,6 +201,7 @@ PHOTO_PAGES = {
     "Johnson's|Shampoo baby - Cabello claro": 'https://www.exito.com/johnsons-baby-shampoo-manzanilla-x-200-ml-347355/p#2',
     "Johnson's|Crema líquida baby": 'https://www.exito.com/crema-hidratante-lquida-johnsons-baby-original-x-798-ml-268227/p#2',
     "Johnson's|Crema líquida - Avena": 'https://www.exito.com/johnsons-baby-crema-hidratante-avena-x-800-ml-190550/p#2',
+    'Majikal|Shiny Lip Oil': 'https://www.majikalbeauty.com/products/lip-oil#3',   # foto de 4064 px; la #1 (carrito) se recortaba mal
 }
 
 # Productos cuyos tonos están publicados como productos separados: la foto de un tono no representa
@@ -213,7 +214,6 @@ EXCLUDE = {
     'Bloomshell|Trío de Rubores': 'el recorte borraba partes del producto',
     'Bloomshell|Papel matificante Bloom powder paper': 'el recorte borraba partes del producto',
     'Bloomshell|Kit Kiss Love': 'el recorte borraba partes del producto',
-    'Majikal|Shiny Lip Oil': 'la foto de la tienda es de ambiente y el recorte borraba partes',
     'Atenea|Paleta de sombras multiusos Moccalush': 'Ágata Beauty prefiere la foto del catálogo',
     'Atenea|Polvo en gel matificante Matterpowder': 'el recorte borraba partes del producto',
     "Johnson's|Crema líquida - Avena": 'la tienda muestra otra versión de la etiqueta',

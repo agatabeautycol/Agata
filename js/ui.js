@@ -262,7 +262,8 @@ function showShadePhoto(container, product, shade) {
   if (!img) return;
   img.dataset.originalSrc ??= img.getAttribute('src');
   img.dataset.originalAlt ??= img.getAttribute('alt');
-  const src = shade?.imageLarge ?? shade?.image;
+  // Sin foto grande (muestras de color pequeñas) la foto del producto se queda y solo cambia el texto.
+  const src = shade?.imageLarge;
   if (src) {
     img.src = src;
     img.alt = `${product.name}, ${shadeWord(product).toLowerCase()} ${shade.name} (foto de la página oficial)`;
@@ -277,7 +278,7 @@ function showShadePhoto(container, product, shade) {
   } else {
     img.src = img.dataset.originalSrc;
     img.alt = img.dataset.originalAlt;
-    caption.textContent = '';
+    caption.textContent = shade ? `${shadeWord(product)}: ${shade.name}` : '';
   }
 }
 

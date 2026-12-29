@@ -4280,11 +4280,11 @@
       "brand": "Majikal",
       "category": "Labios",
       "price": 22000,
-      "image": "assets/images/productos/majikal-031-3.webp",
-      "imageWidth": 201,
-      "imageHeight": 201,
-      "imageAlt": "Shiny Lip Oil de Majikal, fotografía del catálogo",
-      "imageSource": "Catálogo de Canva (PDF), página 31",
+      "imageWidth": 800,
+      "imageHeight": 800,
+      "image": "assets/images/productos-hd/majikal-031-3.webp",
+      "imageAlt": "Shiny Lip Oil de Majikal",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/Majikal-Beauty-380-Editar_jpg.jpg",
       "gallery": [
         {
           "src": "assets/images/productos/majikal-031-3-variantes.webp",
@@ -4300,9 +4300,6 @@
           "image": "assets/images/tonos/majikal-031-3/peachy-baby.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/peachy-baby-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.7220,0.4560,0.8159,0.5346"
         },
         {
@@ -4310,9 +4307,6 @@
           "image": "assets/images/tonos/majikal-031-3/toffee.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/toffee-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.4492,0.4560,0.5432,0.5346"
         },
         {
@@ -4320,9 +4314,6 @@
           "image": "assets/images/tonos/majikal-031-3/minty.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/minty-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.6386,0.4560,0.7326,0.5346"
         },
         {
@@ -4330,9 +4321,6 @@
           "image": "assets/images/tonos/majikal-031-3/goddess.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/goddess-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.1462,0.4560,0.2402,0.5346"
         },
         {
@@ -4340,9 +4328,6 @@
           "image": "assets/images/tonos/majikal-031-3/coconut.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/coconut-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.5515,0.4560,0.6455,0.5346"
         },
         {
@@ -4350,9 +4335,6 @@
           "image": "assets/images/tonos/majikal-031-3/berrys.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/berrys-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.2485,0.4560,0.3424,0.5346"
         },
         {
@@ -4360,9 +4342,6 @@
           "image": "assets/images/tonos/majikal-031-3/bombon.webp",
           "imageWidth": 125,
           "imageHeight": 125,
-          "imageLarge": "assets/images/tonos/majikal-031-3/bombon-grande.webp",
-          "imageLargeWidth": 125,
-          "imageLargeHeight": 125,
           "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_7.55.50_AM.jpg#crop=0.3621,0.4560,0.4561,0.5346"
         }
       ],
