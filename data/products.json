@@ -2916,6 +2916,16 @@
       "page": 13,
       "shades": [
         {
+          "name": "02 Duranno",
+          "image": "assets/images/tonos/bloomshell-013-1/02-duranno.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-1/02-duranno-grande.webp",
+          "imageLargeWidth": 471,
+          "imageLargeHeight": 471,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-2026-05-29T074527.944.png"
+        },
+        {
           "name": "04 Lula",
           "image": "assets/images/tonos/bloomshell-013-1/04-lula.webp",
           "imageWidth": 240,

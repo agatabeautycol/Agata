@@ -152,7 +152,7 @@ SHADE_PAGES = {
         'label': 'Tono', 'source': 'https://www.nivea.com.co/productos/protector-labial-strawberry-shine-40058088508390057.html'},
     # Productos nuevos (catálogo de 142 páginas): cada tono es un producto en la tienda de Bloomshell.
     'Bloomshell|Rubor líquido Bloom Floral': {
-        'store': 'https://bloomshell.co', 'title': r'^bloom floral liquid (?P<tono>.+)$',
+        'store': 'https://bloomshell.co', 'title': r'^bloom fl?oral liquid (?P<tono>.+)$',   # la tienda escribe "foral" en el 02
         'source': 'https://bloomshell.co/search?q=bloom+floral+liquid'},
     'Bloomshell|Iluminador líquido Dewy': {
         'store': 'https://bloomshell.co', 'title': r'^dewy bloom iluminador liquido (?P<tono>.+?)\s*\(\d+\)$',
