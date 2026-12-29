@@ -2913,7 +2913,41 @@
           "alt": "Rubor líquido Bloom Floral: tonos y presentaciones según el catálogo"
         }
       ],
-      "page": 13
+      "page": 13,
+      "shades": [
+        {
+          "name": "04 Lula",
+          "image": "assets/images/tonos/bloomshell-013-1/04-lula.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-1/04-lula-grande.webp",
+          "imageLargeWidth": 435,
+          "imageLargeHeight": 435,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-2026-05-29T074537.594.png"
+        },
+        {
+          "name": "05 Elsie",
+          "image": "assets/images/tonos/bloomshell-013-1/05-elsie.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-1/05-elsie-grande.webp",
+          "imageLargeWidth": 533,
+          "imageLargeHeight": 533,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-2026-05-29T074542.420.png"
+        },
+        {
+          "name": "06 Helene",
+          "image": "assets/images/tonos/bloomshell-013-1/06-helene.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-1/06-helene-grande.webp",
+          "imageLargeWidth": 461,
+          "imageLargeHeight": 461,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/Pagina-web-2-2026-05-29T074544.751.png"
+        }
+      ],
+      "shadesLabel": "Tono",
+      "shadesSource": "https://bloomshell.co/search?q=bloom+floral+liquid"
     },
     {
       "id": "bloomshell-013-2",
@@ -2935,7 +2969,41 @@
           "alt": "Iluminador líquido Dewy: tonos y presentaciones según el catálogo"
         }
       ],
-      "page": 13
+      "page": 13,
+      "shades": [
+        {
+          "name": "Bronzy",
+          "image": "assets/images/tonos/bloomshell-013-2/bronzy.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-2/bronzy-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/PAGINAWEBDETALCONINFORMACIONLEGALSOLICITADA_83.png"
+        },
+        {
+          "name": "Perla",
+          "image": "assets/images/tonos/bloomshell-013-2/perla.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-2/perla-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/PAGINAWEBDETALCONINFORMACIONLEGALSOLICITADA_81_be5ef20e-b795-4dc6-a901-c4f789c9cbf7.png"
+        },
+        {
+          "name": "Rose",
+          "image": "assets/images/tonos/bloomshell-013-2/rose.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/bloomshell-013-2/rose-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0979/0685/2024/files/PAGINAWEBDETALCONINFORMACIONLEGALSOLICITADA_82.png"
+        }
+      ],
+      "shadesLabel": "Tono",
+      "shadesSource": "https://bloomshell.co/search?q=dewy+bloom"
     },
     {
       "id": "bloomshell-015-1",
@@ -4249,11 +4317,11 @@
       "category": "Rostro",
       "section": "Rostro",
       "price": 37500,
-      "image": "assets/images/productos/majikal-032-1.webp",
-      "imageWidth": 322,
-      "imageHeight": 322,
-      "imageAlt": "Rubor Magic cheek de Majikal, fotografía del catálogo",
-      "imageSource": "Catálogo de Canva (PDF), página 32",
+      "imageWidth": 800,
+      "imageHeight": 800,
+      "image": "assets/images/productos-hd/majikal-032-1.webp",
+      "imageAlt": "Rubor Magic cheek de Majikal",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.53.43_AM.jpg",
       "gallery": [
         {
           "src": "assets/images/productos/majikal-032-1-variantes.webp",
@@ -4262,7 +4330,60 @@
           "alt": "Rubor Magic cheek: tonos y presentaciones según el catálogo"
         }
       ],
-      "page": 32
+      "page": 32,
+      "shades": [
+        {
+          "name": "Rockstar",
+          "image": "assets/images/tonos/majikal-032-1/rockstar.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/majikal-032-1/rockstar-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.50_AM.jpg"
+        },
+        {
+          "name": "Princess",
+          "image": "assets/images/tonos/majikal-032-1/princess.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/majikal-032-1/princess-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.31.09_AM.jpg"
+        },
+        {
+          "name": "Coral",
+          "image": "assets/images/tonos/majikal-032-1/coral.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/majikal-032-1/coral-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.40_AM.jpg"
+        },
+        {
+          "name": "Blushy",
+          "image": "assets/images/tonos/majikal-032-1/blushy.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/majikal-032-1/blushy-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.30.58_AM.jpg"
+        },
+        {
+          "name": "Lovely"
+        },
+        {
+          "name": "Purple"
+        },
+        {
+          "name": "Happy"
+        }
+      ],
+      "shadesLabel": "Color",
+      "shadesSource": "https://www.majikalbeauty.com/products/colorete-en-forma-de-rosa"
     },
     {
       "id": "majikal-032-2",
@@ -4294,7 +4415,38 @@
           "alt": "Corrector pure cover: tonos y presentaciones según el catálogo"
         }
       ],
-      "page": 32
+      "page": 32,
+      "shades": [
+        {
+          "name": "00 Winter"
+        },
+        {
+          "name": "01 Snow"
+        },
+        {
+          "name": "02 Off White"
+        },
+        {
+          "name": "03 Latina"
+        },
+        {
+          "name": "3.5 Honey"
+        },
+        {
+          "name": "04 Cream brûlée"
+        },
+        {
+          "name": "05 Caramel"
+        },
+        {
+          "name": "06 Mocca"
+        },
+        {
+          "name": "08 Rose"
+        }
+      ],
+      "shadesLabel": "Color",
+      "shadesSource": "https://www.majikalbeauty.com/products/asset-pack-9594011650-example-product-3"
     },
     {
       "id": "atenea-033-1",
@@ -9280,7 +9432,41 @@
       "imageHeight": 336,
       "imageAlt": "Perfume capilar de Fantiluna, fotografía del catálogo",
       "imageSource": "Catálogo de Canva (PDF), página 136",
-      "page": 136
+      "page": 136,
+      "shades": [
+        {
+          "name": "Diamante",
+          "image": "assets/images/tonos/fantiluna-136-1/diamante.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/fantiluna-136-1/diamante-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://fantiluna.com/wp-content/uploads/2025/11/Diamante.png"
+        },
+        {
+          "name": "Zafiro",
+          "image": "assets/images/tonos/fantiluna-136-1/zafiro.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/fantiluna-136-1/zafiro-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://fantiluna.com/wp-content/uploads/2025/11/Zafiro.png"
+        },
+        {
+          "name": "Amatista",
+          "image": "assets/images/tonos/fantiluna-136-1/amatista.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/fantiluna-136-1/amatista-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://fantiluna.com/wp-content/uploads/2025/11/Amatista.png"
+        }
+      ],
+      "shadesLabel": "Aroma",
+      "shadesSource": "https://fantiluna.com/categoria-producto/perfumes-capilares/"
     },
     {
       "id": "fantiluna-137-1",
@@ -9834,11 +10020,11 @@
       "category": "Rostro",
       "section": "Rostro",
       "price": 25000,
-      "image": "assets/images/productos/lula-141-1.webp",
-      "imageWidth": 387,
-      "imageHeight": 387,
-      "imageAlt": "Base líquida de Lula, fotografía del catálogo",
-      "imageSource": "Catálogo de Canva (PDF), página 141",
+      "imageWidth": 800,
+      "imageHeight": 800,
+      "image": "assets/images/productos-hd/lula-141-1.webp",
+      "imageAlt": "Base líquida de Lula",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/BASEMATE_TONO1_EC_CO_001.jpg",
       "gallery": [
         {
           "src": "assets/images/productos/lula-141-1-variantes.webp",
@@ -9847,7 +10033,29 @@
           "alt": "Base líquida: tonos y presentaciones según el catálogo"
         }
       ],
-      "page": 141
+      "page": 141,
+      "shades": [
+        {
+          "name": "1 BA"
+        },
+        {
+          "name": "2 BA"
+        },
+        {
+          "name": "3 BA"
+        },
+        {
+          "name": "4 BA"
+        },
+        {
+          "name": "5 BA"
+        },
+        {
+          "name": "6 BA"
+        }
+      ],
+      "shadesLabel": "Color",
+      "shadesSource": "https://lulabeauty.co/products/base-liquida-mate"
     }
   ]
 }

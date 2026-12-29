@@ -5,6 +5,7 @@ Agrega los tonos de cada producto (nombre + foto de referencia) desde su página
     pip install pillow
     python3 scripts/fetch-shades.py            # todos los productos de SHADE_PAGES
     python3 scripts/fetch-shades.py Montoc     # solo una marca
+    python3 scripts/fetch-shades.py "Lula|Base líquida"   # solo un producto
 
 Funciona con tiendas Shopify (lee /products/<handle>.json; una página de búsqueda usa el primer
 resultado), VTEX (Samy) y WooCommerce (lee las variaciones de la página): toma la opción de tono/color de cada
@@ -149,6 +150,19 @@ SHADE_PAGES = {
         'items': [('Strawberry Shine', 'https://www.nivea.com.co/productos/protector-labial-strawberry-shine-40058088508390057.html'),
                   ('Blackberry Shine', 'https://www.nivea.com.co/productos/protector-labial-blackberry-shine-40059007645460057.html')],
         'label': 'Tono', 'source': 'https://www.nivea.com.co/productos/protector-labial-strawberry-shine-40058088508390057.html'},
+    # Productos nuevos (catálogo de 142 páginas): cada tono es un producto en la tienda de Bloomshell.
+    'Bloomshell|Rubor líquido Bloom Floral': {
+        'store': 'https://bloomshell.co', 'title': r'^bloom floral liquid (?P<tono>.+)$',
+        'source': 'https://bloomshell.co/search?q=bloom+floral+liquid'},
+    'Bloomshell|Iluminador líquido Dewy': {
+        'store': 'https://bloomshell.co', 'title': r'^dewy bloom iluminador liquido (?P<tono>.+?)\s*\(\d+\)$',
+        'source': 'https://bloomshell.co/search?q=dewy+bloom'},
+    'Majikal|Rubor Magic cheek': 'https://www.majikalbeauty.com/products/colorete-en-forma-de-rosa',
+    'Majikal|Corrector pure cover': 'https://www.majikalbeauty.com/products/asset-pack-9594011650-example-product-3',
+    'Lula|Base líquida': 'https://lulabeauty.co/products/base-liquida-mate',
+    'Fantiluna|Perfume capilar': {
+        'woo': 'https://fantiluna.com', 'category': 323, 'title': r'^perfume capilar (?!mini)(?P<tono>.+)$', 'label': 'Aroma',
+        'source': 'https://fantiluna.com/categoria-producto/perfumes-capilares/'},
     # Fantiluna (WooCommerce): cada aroma es un producto de la categoría.
     'Fantiluna|Mantequilla corporal x 220 ml': {
         'woo': 'https://fantiluna.com', 'category': 340, 'title': r'^mantequilla corporal (?P<tono>.+?)(?: 220 ?ml)?$',
@@ -174,6 +188,7 @@ SHADE_PAGES = {
 
 # Nombres de la página oficial ajustados con autorización de Ágata Beauty, por producto.
 SHADE_NAME_FIXES = {
+    'Lula|Base líquida': {f'{n} ba': f'{n} BA' for n in range(1, 7)},   # la tienda los escribe "1 - BA"
     'Lula|Lápiz delineador de ojos': {'magico': 'Mágico'},
     # Sabores con los nombres del catálogo ("Fresa, cereza, menta y medicado").
     'Chap Stick|Protector labial': {'Strawberry': 'Fresa', 'Cherry': 'Cereza', 'Mint': 'Menta', 'Med': 'Medicado'},
@@ -280,7 +295,7 @@ def white_to_alpha(img, tolerance=12):
     return Image.fromarray(out)
 
 # Tonos cuyas fotos de la tienda no muestran el producto (primer plano de textura, ambiente): solo nombres.
-NAMES_ONLY = set()
+NAMES_ONLY = {'Lula|Base líquida'}   # la tienda solo tiene foto de 1 de los 6 tonos
 
 _SESSION = None
 MARGIN = 0.10         # aire mínimo alrededor del producto
@@ -579,7 +594,7 @@ def main():
     data = json.loads(DATA.read_text())
     by_key = {f"{p['brand']}|{p['name']}": p for p in data['products']}
     for key, url in SHADE_PAGES.items():
-        if only and not key.startswith(f'{only}|'):
+        if only and key != only and not key.startswith(f'{only}|'):   # una marca o un "Marca|Producto"
             continue
         product = by_key.get(key)
         if not product:
