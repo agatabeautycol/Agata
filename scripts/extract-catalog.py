@@ -62,6 +62,13 @@ PRESERVE_FIELDS = ('shades', 'shadesLabel', 'shadesSource', 'shadesSourceLabel')
 KEEP_WITHOUT_PAGE = {'Lula|Lápiz delineador de ojos'}   # su página se quitó de Canva en diciembre 2026
 
 OVERRIDES = {
+    # Pedido de Ágata Beauty: en vez de la imagen de tonos del catálogo, la rosa vista de frente (foto de la
+    # tienda de Majikal, recortada). Vive en assets/images/galeria/, que el extractor no borra.
+    'majikal-032-1': {'gallery': [{
+        'src': 'assets/images/galeria/majikal-032-1-flor.webp', 'width': 300, 'height': 300,
+        'alt': 'Rubor Magic Cheek: la rosa vista de frente',
+        'caption': 'La forma de la rosa, vista de frente (foto de la página oficial de la marca)',
+        'source': 'https://cdn.shopify.com/s/files/1/0770/0296/5144/files/Copia_de_WhatsApp_Image_2026-04-16_at_9.33.51_AM_3.jpg'}]},
     # p. 128: "Original o avena: $39.000" quedaba pegado al nombre; es la opción del producto, con un solo precio.
     'arrurru-128-2': {'variants': [{'label': 'Original o avena', 'price': 39000}]},
 }
