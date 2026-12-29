@@ -207,6 +207,7 @@ PHOTO_PAGES = {
 # al producto completo, así que no se reemplaza automáticamente.
 # Fotos oficiales que no sirven para recortar el fondo (se queda la foto del catálogo).
 EXCLUDE = {
+    'Majikal|Corrector pure cover': 'la tienda muestra otro empaque (tapa rosada; en el catálogo es negra)',
     # Revisadas por Ágata Beauty: el recorte borraba partes del producto.
     'Montoc|Base Glow Filter': 'el recorte borraba partes del producto',
     'Bloomshell|Trío de Rubores': 'el recorte borraba partes del producto',
@@ -301,7 +302,7 @@ def main():
     sources = json.loads(sources_file.read_text()) if sources_file.exists() else {}
     OUT.mkdir(parents=True, exist_ok=True)
     for key in sorted(set(pages) | (SKIP & set(shades.SHADE_PAGES))):
-        if only and not key.startswith(f'{only}|'):
+        if only and key != only and not key.startswith(f'{only}|'):   # una marca o un "Marca|Producto"
             continue
         if key in EXCLUDE:
             print(f'-- {key}: {EXCLUDE[key]}')
@@ -332,7 +333,7 @@ def main():
     # Fotos originales entregadas (tienen prioridad sobre las de la página oficial).
     for file in sorted(LOCAL.glob('*')) if LOCAL.exists() else []:
         key = by_id.get(file.stem)
-        if file.suffix.lower() not in ('.png', '.jpg', '.jpeg', '.webp') or (only and not (key or '').startswith(f'{only}|')):
+        if file.suffix.lower() not in ('.png', '.jpg', '.jpeg', '.webp') or (only and key != only and not (key or '').startswith(f'{only}|')):
             continue
         if not key:
             print(f'!! {file.name}: el nombre no coincide con ningún ID de data/products.json')
