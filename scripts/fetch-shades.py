@@ -188,6 +188,7 @@ SHADE_PAGES = {
 
 # Nombres de la página oficial ajustados con autorización de Ágata Beauty, por producto.
 SHADE_NAME_FIXES = {
+    'Bloomshell|Rubor líquido Bloom Floral': {'02 duranno': '02 Durazno'},   # la tienda escribe "duranno"; confirmado por Ágata Beauty
     'Lula|Base líquida': {f'{n} ba': f'{n} BA' for n in range(1, 7)},   # la tienda los escribe "1 - BA"
     'Lula|Lápiz delineador de ojos': {'magico': 'Mágico'},
     # Sabores con los nombres del catálogo ("Fresa, cereza, menta y medicado").
