@@ -4362,10 +4362,12 @@
       "imageSource": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/WhatsApp_Image_2026-08-04_at_8.53.43_AM.jpg",
       "gallery": [
         {
-          "src": "assets/images/productos/majikal-032-1-variantes.webp",
-          "width": 321,
-          "height": 288,
-          "alt": "Rubor Magic cheek: tonos y presentaciones según el catálogo"
+          "src": "assets/images/galeria/majikal-032-1-flor.webp",
+          "width": 300,
+          "height": 300,
+          "alt": "Rubor Magic Cheek: la rosa vista de frente",
+          "caption": "La forma de la rosa, vista de frente (foto de la página oficial de la marca)",
+          "source": "https://cdn.shopify.com/s/files/1/0770/0296/5144/files/Copia_de_WhatsApp_Image_2026-04-16_at_9.33.51_AM_3.jpg"
         }
       ],
       "page": 32,

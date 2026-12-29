@@ -317,7 +317,7 @@ export function renderDetail(container, product, brand) {
       }),
       ...product.gallery.map((g) => el('figure', { class: 'detail-gallery' }, [
         el('img', { src: g.src, alt: g.alt ?? '', width: g.width, height: g.height, loading: 'lazy', decoding: 'async' }),
-        el('figcaption', { text: 'Tonos y presentaciones, como aparecen en el catálogo' }),
+        el('figcaption', { text: g.caption ?? 'Tonos y presentaciones, como aparecen en el catálogo' }),
       ])),
       order
         ? el('a', {
