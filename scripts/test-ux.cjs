@@ -20,8 +20,8 @@ async function run(viewport, label) {
   await page.goto(BASE, { waitUntil: 'networkidle' });
   await page.screenshot({ path: `${OUT}/${label}-portada.png` });
   const total = await count();
-  check(`[${label}] carga los 263 productos`, total === 263, `(${total})`);
-  check(`[${label}] contador inicial`, /263 de 263/.test(await resultText()), await resultText());
+  check(`[${label}] carga los 264 productos`, total === 264, `(${total})`);
+  check(`[${label}] contador inicial`, /264 de 264/.test(await resultText()), await resultText());
 
   // Sin scroll horizontal
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
@@ -47,7 +47,7 @@ async function run(viewport, label) {
   await search.fill('xyzinexistente'); await page.waitForTimeout(300);
   check(`[${label}] estado sin resultados visible`, await page.locator('[data-empty]').isVisible());
   await page.locator('[data-clear]').click();
-  check(`[${label}] "Limpiar búsqueda" restaura todo`, (await count()) === 263 && (await search.inputValue()) === '');
+  check(`[${label}] "Limpiar búsqueda" restaura todo`, (await count()) === 264 && (await search.inputValue()) === '');
 
   // Filtros con contadores cruzados
   await page.locator('[data-categories] [data-category="labios"]').click();
@@ -65,7 +65,7 @@ async function run(viewport, label) {
   check(`[${label}] atrás: vuelve a solo categoría`, (await count()) === 16 && page.url().includes('cat=labios'), page.url());
   await page.goBack();
   await page.waitForTimeout(200);
-  check(`[${label}] atrás: sin filtros`, (await count()) === 263);
+  check(`[${label}] atrás: sin filtros`, (await count()) === 264);
 
   // Agrupación
   const groupTitles = async () => page.locator('#catalogo .group-title, #catalogo .product-group > h3, #catalogo .product-group h3.brand-title').allTextContents();

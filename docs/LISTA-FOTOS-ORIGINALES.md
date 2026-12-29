@@ -1,6 +1,6 @@
 # Fotos originales que se necesitan (opción A)
 
-Son los **263 productos** del catálogo: hoy todas las fotos salen del PDF de Canva en baja resolución. Si no tienes todas, empieza por la prioridad **Alta** (71 fotos), luego **Media** (178) y **Baja** (14).
+Son los **264 productos** del catálogo: hoy todas las fotos salen del PDF de Canva en baja resolución. Si no tienes todas, empieza por la prioridad **Alta** (71 fotos), luego **Media** (179) y **Baja** (14).
 
 ## Cómo deben ser las fotos
 
@@ -32,7 +32,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Ruby Rose | 2 | 0 | 2 | 0 |
 | Prosa | 12 | 2 | 9 | 1 |
 | Samy | 12 | 0 | 12 | 0 |
-| Lula | 12 | 7 | 5 | 0 |
+| Lula | 13 | 7 | 6 | 0 |
 | Raquel | 1 | 0 | 1 | 0 |
 | OG | 6 | 3 | 3 | 0 |
 | Schwarzkopf | 2 | 0 | 2 | 0 |
@@ -51,7 +51,7 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | Nivea | 9 | 1 | 8 | 0 |
 | Chap Stick | 1 | 0 | 1 | 0 |
 | Fantiluna | 7 | 1 | 5 | 1 |
-| **Total** | **263** | **71** | **178** | **14** |
+| **Total** | **264** | **71** | **179** | **14** |
 
 ## Lista por marca
 
@@ -211,10 +211,11 @@ La misma lista, para marcar las que ya tienes, está en [`LISTA-FOTOS-ORIGINALES
 | `samy-058-1.png` | Esponja de maquillaje | — | 58 | Media |
 | `samy-058-2.png` | Brocha retráctil | — | 58 | Media |
 
-### Lula (12)
+### Lula (13)
 
 | Archivo | Producto | Presentación | Pág. | Prioridad |
 | --- | --- | --- | ---: | --- |
+| `lula-055-1.png` | Lápiz delineador de ojos | — | — | Media |
 | `lula-059-1.png` | Aceite para labios con charm | — | 59 | Media |
 | `lula-059-2.png` | Bálsamo de labios | — | 59 | Alta |
 | `lula-060-1.png` | Bálsamo desmaquillante | — | 60 | Alta |

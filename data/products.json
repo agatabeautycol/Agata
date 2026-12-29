@@ -6316,6 +6316,66 @@
       "page": 58
     },
     {
+      "id": "lula-055-1",
+      "name": "Lápiz delineador de ojos",
+      "brand": "Lula",
+      "category": "Ojos y cejas",
+      "section": "Ojos",
+      "price": 10000,
+      "imageWidth": 800,
+      "imageHeight": 800,
+      "image": "assets/images/productos-hd/lula-055-1.webp",
+      "imageAlt": "Lápiz delineador de ojos de Lula",
+      "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Mayo-swatches-1.jpg",
+      "shades": [
+        {
+          "name": "Equilibrio"
+        },
+        {
+          "name": "Mágico",
+          "image": "assets/images/tonos/lula-055-1/magico.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/lula-055-1/magico-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Mayo-swatches-13.jpg"
+        },
+        {
+          "name": "Intriga",
+          "image": "assets/images/tonos/lula-055-1/intriga.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/lula-055-1/intriga-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Mayo-swatches-5.jpg"
+        },
+        {
+          "name": "Vibra",
+          "image": "assets/images/tonos/lula-055-1/vibra.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/lula-055-1/vibra-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Mayo-swatches-7.jpg"
+        },
+        {
+          "name": "Radiante",
+          "image": "assets/images/tonos/lula-055-1/radiante.webp",
+          "imageWidth": 240,
+          "imageHeight": 240,
+          "imageLarge": "assets/images/tonos/lula-055-1/radiante-grande.webp",
+          "imageLargeWidth": 800,
+          "imageLargeHeight": 800,
+          "imageSource": "https://cdn.shopify.com/s/files/1/0570/3086/9078/files/Mayo-swatches-9.jpg"
+        }
+      ],
+      "shadesLabel": "Color",
+      "shadesSource": "https://lulabeauty.co/products/lapiz-delineador-para-ojos"
+    },
+    {
       "id": "lula-059-1",
       "name": "Aceite para labios con charm",
       "brand": "Lula",

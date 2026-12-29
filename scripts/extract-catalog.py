@@ -57,6 +57,10 @@ LABEL_TITLES = {10: 'Indicada para', 57: 'Opciones', 95: 'Aromas'}
 PRESERVE_FIELDS = ('shades', 'shadesLabel', 'shadesSource', 'shadesSourceLabel')
 
 # Correcciones manuales verificadas contra las páginas renderizadas.
+# Productos que ya no están en el PDF de Canva pero Ágata Beauty quiere seguir mostrando: se copian del
+# data/products.json anterior (con su foto y tonos), sin número de página.
+KEEP_WITHOUT_PAGE = {'Lula|Lápiz delineador de ojos'}   # su página se quitó de Canva en diciembre 2026
+
 OVERRIDES = {
     # p. 128: "Original o avena: $39.000" quedaba pegado al nombre; es la opción del producto, con un solo precio.
     'arrurru-128-2': {'variants': [{'label': 'Original o avena', 'price': 39000}]},
@@ -531,6 +535,16 @@ def main():
         save_page(page, pno, brand, page_ids, pages)
         print(f'p{pno:3d} {brand!s:16} {section!s:18} {len(page_ids)} producto(s)')
 
+    found = {f"{p['brand']}|{p['name']}" for p in products}
+    for key in sorted(KEEP_WITHOUT_PAGE - found):
+        if key not in previous:
+            print(f'!! {key}: no está en el PDF ni en el data/products.json anterior')
+            continue
+        kept = {k: v for k, v in previous[key].items() if k not in ('page', 'gallery')}   # la página ya no existe
+        at = next((i for i, p in enumerate(products) if p['brand'] == kept['brand']), len(products))
+        products.insert(at, kept)
+        print(f'++ {key}: se mantiene sin página del catálogo')
+
     data = json.loads(OUT_DATA.read_text()) if OUT_DATA.exists() else {}
     data['pages'] = pages
     data['products'] = products
@@ -551,7 +565,7 @@ def write_products_md(products):
             else money(p['price']) if 'price' in p else '[INFORMACIÓN PENDIENTE]'
         image = f"`{Path(p['image']).name}`" if p.get('image') else 'Foto pendiente'
         rows.append(f"| `{p['id']}` | {p['name']} | {p['brand']} | {p.get('category', '[INFORMACIÓN PENDIENTE]')} "
-                    f"| — | {price} | {image} | {p['page']} |")
+                    f"| — | {price} | {image} | {p.get('page', '—')} |")
     OUT_MD.write_text(
         '# Productos del catálogo Ágata Beauty 2026\n\n'
         f'{len(products)} productos extraídos del catálogo de Canva. Este archivo lo genera '

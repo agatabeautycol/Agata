@@ -615,13 +615,13 @@ Correcciones aplicadas solo a la web (el diseño de Canva queda igual), definida
 
 Fuente: PDF del diseño "1. Catálogo AGATA Beauty" descargado desde Canva por Ágata Beauty (142 páginas, "PDF estándar"; se guarda en `catalogo-original/catalogo.pdf`, fuera del repositorio).
 
-- **15 productos nuevos** (de 249 a 263; de 27 a 29 marcas):
+- **15 productos nuevos** (de 249 a 264 con el lápiz de Lula; de 27 a 29 marcas):
   - Bloomshell (p. 13): Rubor líquido Bloom Floral, Iluminador líquido Dewy.
   - Majikal (p. 32): Rubor Magic cheek, Corrector pure cover (6 gr y 23 gr).
   - **Ruby Rose** (marca nueva, p. 46): Gel de cejas (Ojos y cejas), Primer Alicia (Preparación y fijación).
   - **Arrurrú** (marca nueva, pp. 127-129): Shampoo cabello claro, cabello oscuro y suavidad x 750 ml; Shampoo y baño líquido x 750 ml (original o avena); Colonia Original Azul y Rosada (30, 220 y 800 ml).
   - Fantiluna (p. 136): Perfume capilar (70 y 130 ml). Johnson's (p. 140): Aceite rosado (50 y 100 ml). Lula (p. 141): Base líquida.
-- **Quitado:** Lula Lápiz delineador de ojos (su página ya no está en Canva).
+- **Se mantiene sin página:** Lula Lápiz delineador de ojos. Su página se quitó de Canva, pero Ágata Beauty pidió seguir mostrándolo: se conserva con su foto, tonos y precio ($10.000), sin enlace al catálogo original (`KEEP_WITHOUT_PAGE` en `scripts/extract-catalog.py`).
 - **Páginas omitidas:** p. 14 (repite exactamente la p. 12) y p. 142 (foto suelta del aceite Johnson's, sin nombre ni precio).
 - **Ortografía en la web:** marcas "Arrurrú" (en Canva también aparece "Arrurú"), "Johnson's" (Canva: "JHONSON'S"), "Lula" y "Ruby Rose"; "cabello claro/oscuro", "líquido", "x 750 ml".
 - Precios de los productos que ya estaban: sin cambios. Como las páginas nuevas corren la numeración, los códigos de producto (`marca-página-n`) cambiaron; las fotos en alta resolución y las de los tonos se reasignaron por nombre, y `LISTA-FOTOS-ORIGINALES` usa los códigos nuevos.

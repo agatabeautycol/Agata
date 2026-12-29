@@ -111,6 +111,7 @@ SHADE_PAGES = {
         'vtex': 'https://www.samycosmetics.com', 'ft': 'paleta x 9',
         'title': r'^paleta x 9 sombras de ojos samy # (?P<tono>.+)$',
         'source': 'https://www.samycosmetics.com/paleta-x-9-sombra-de-ojos-samy-20-moon-s439/p'},
+    'Lula|Lápiz delineador de ojos': 'https://lulabeauty.co/products/lapiz-delineador-para-ojos',
     'Lula|Aceite para labios con charm': 'https://lulabeauty.co/products/aceite-para-labios-con-charm',
     'Lula|Bálsamo de labios': 'https://lulabeauty.co/products/balsamo-de-labios',
     'Lula|Toallas húmedas desmaquillantes': 'https://lulabeauty.co/products/toallas-humedas-desmaquillante-pepino-lula',
@@ -173,6 +174,7 @@ SHADE_PAGES = {
 
 # Nombres de la página oficial ajustados con autorización de Ágata Beauty, por producto.
 SHADE_NAME_FIXES = {
+    'Lula|Lápiz delineador de ojos': {'magico': 'Mágico'},
     # Sabores con los nombres del catálogo ("Fresa, cereza, menta y medicado").
     'Chap Stick|Protector labial': {'Strawberry': 'Fresa', 'Cherry': 'Cereza', 'Mint': 'Menta', 'Med': 'Medicado'},
     # "Glow Filter" ya está en el nombre del producto (y la tienda escribe "Gow Filter" en 7 de 8).

@@ -1,6 +1,6 @@
 # Productos del catálogo Ágata Beauty 2026
 
-263 productos extraídos del catálogo de Canva. Este archivo lo genera `scripts/extract-catalog.py` a partir de `data/products.json`: no lo edites a mano.
+264 productos extraídos del catálogo de Canva. Este archivo lo genera `scripts/extract-catalog.py` a partir de `data/products.json`: no lo edites a mano.
 
 Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIENTE]`.
 
@@ -112,6 +112,7 @@ Referencia: el catálogo no incluye códigos de referencia `[INFORMACIÓN PENDIE
 | `samy-057-2` | Paleta de sombras x9 | Samy | Ojos y cejas | — | $26.000 | `samy-057-2.webp` | 57 |
 | `samy-058-1` | Esponja de maquillaje | Samy | Brochas, accesorios y kits | — | $13.000 | `samy-058-1.webp` | 58 |
 | `samy-058-2` | Brocha retráctil | Samy | Brochas, accesorios y kits | — | $25.500 | `samy-058-2.webp` | 58 |
+| `lula-055-1` | Lápiz delineador de ojos | Lula | Ojos y cejas | — | $10.000 | `lula-055-1.webp` | — |
 | `lula-059-1` | Aceite para labios con charm | Lula | Labios | — | $18.000 | `lula-059-1.webp` | 59 |
 | `lula-059-2` | Bálsamo de labios | Lula | Labios | — | $12.000 | `lula-059-2.webp` | 59 |
 | `lula-060-1` | Bálsamo desmaquillante | Lula | Cuidado facial | — | $18.000 | `lula-060-1.webp` | 60 |
